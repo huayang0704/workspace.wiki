@@ -1,5 +1,5 @@
 * [Home](https://github.com/huayang0704/workspace/wiki)
-* [navigator]()
+* [Navigator]()
 * [Command]()
   * [Linux]()
   * [Git]()
