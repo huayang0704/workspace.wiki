@@ -1,4 +1,4 @@
-* [Home](https://github.com/huayang0704/workspace/wiki)
+* [Home](Home)
 * [Navigator]()
   * [Tool](Tool)
 * [Command]()
@@ -24,4 +24,4 @@
   * [Scala]()
   * [PHP]()
   * [C++]()
-  * [Markdown](https://github.com/huayang0704/workspace/wiki/MarkdownSyntax)
+  * [Markdown](MarkdownSyntax)
