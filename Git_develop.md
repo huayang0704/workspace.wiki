@@ -2,7 +2,7 @@
 
 主分支Master
 代码库中应该有且仅有一个主分支，所有提供给用户使用的正式版本都在这个分支上发布，版本库初始化以后，默认就是在主分支上进行开发。
-a
+![图1](https://github.com/huayang0704/workspace/wiki/pic/git_pic/1.png)
 
 开发分支Develop
 日常开发应该在开发分支上完成，我们叫做Develop。
@@ -12,7 +12,7 @@ git checkout -b develop master
 将Develop分支发布到Master分支的命令：
 git checkout master #切换到Master分支
 git merge --no-f develop #对Develop分支发布到Master分支的命令
-
+![图2](https://github.com/huayang0704/workspace/wiki/pic/git_pic/2.png)
 
 临时性分支
 功能分支 feature
@@ -30,7 +30,7 @@ git checkout develop
 git merge --no-ff feature-x
 删除feature分支：
 git branch -d feature-x
-
+![图3](https://github.com/huayang0704/workspace/wiki/pic/git_pic/3.png)
 
 修复bug分支
 软件正式发布以后难免会出现bug，这时需要创建一个分支，进行bug修补，修补分支是从Master分支上面分下来的，修补结束以后，再合并进Master、Develop分支，命名方式fixbug-*的形式
@@ -45,7 +45,7 @@ git checkout develop
 git merge --no-ff fixbug-0.1
 最后删除修补分支
 git branch -d fixbug-0.1
-
+![图4](https://github.com/huayang0704/workspace/wiki/pic/git_pic/4.png)
 
 预发布分支
 在发布正式版本之前(即合并到Master分支之前)，我们可能需要有一个预发布的版本进行测试。预发布分支是从Develop分支分出来的，预发布结束以后，必须合并进Develop和Master分支。命名方式release-*形式。
@@ -61,7 +61,6 @@ git merge --no-ff release-1.2
 删除分支
 git branch -d release-1.2
           
-
 
 
 
