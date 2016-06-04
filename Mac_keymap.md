@@ -1,6 +1,5 @@
 ***
 
-###### Mac快捷键
+###### information
 
-* 前往文件夹
-  * command ＋ shift ＋ G
+* [玩转Mac](https://testerhome.com/topics/3045)
