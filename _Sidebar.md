@@ -6,6 +6,7 @@
   * [Git]()
   * [Maven]()
   * [Idea]()
+  * [Vim](Vim_keymap)
   * [Mac](Mac)
     * [Keymap](Mac_keymap)
   * [Eclipse]()
