@@ -28,7 +28,7 @@
   * [Java]()
   * [Python]()
   * [Shell]()
-  * [Scala]()
+  * [Scala](Scala)
   * [PHP]()
   * [C++]()
   * [Markdown](MarkdownSyntax)
