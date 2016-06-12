@@ -3,7 +3,8 @@
  git push --set-upstream origin feature-3.0
 删除远程分支
 
-
+合并分支
+在develop分支下，git merge feature/b-*
 
 查看本地远程库地址
 git remote -v
