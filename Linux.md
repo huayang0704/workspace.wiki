@@ -1,4 +1,3 @@
-
 ***
 
 ###### Linux
@@ -33,4 +32,13 @@
   * nohup ping www.ibm.com &
 
 ***
+
+***
+* nc
+  * 接受文件的主机: nc -l 4444 >/path/filename.txt
+  * 传递文件的主机: nc hostname 4444 <filename.txt
+
+***
+ 
+
 
