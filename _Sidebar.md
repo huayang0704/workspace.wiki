@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Navigator]()
+  * [read](read)
   * [Tool](Tool)
 * [Command]()
   * [Linux](Linux)
