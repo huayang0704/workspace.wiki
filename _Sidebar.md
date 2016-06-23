@@ -15,7 +15,7 @@
   * [Eclipse]()
 * [Component]()
   * [Hadoop]()
-  * [Hive]()
+  * [Hive](Hive)
   * [Spark]()
     * [目标](Spark_goal)
     * [参考](Spark_reference)
