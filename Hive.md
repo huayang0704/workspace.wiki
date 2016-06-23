@@ -1,2 +1,7 @@
-### 内容介绍
-### Github使用简介
+***
+
+* 执行hql
+  * hive --hivevar dt=20160622 "test.hql"
+
+
+***
