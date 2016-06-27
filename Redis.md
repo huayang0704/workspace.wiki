@@ -1,0 +1,3 @@
+***
+* 随机key
+  * RANDOMKEY
