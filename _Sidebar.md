@@ -21,7 +21,7 @@
     * [参考](Spark_reference)
   * [Storm]()
   * [HBase]()
-  * [Redis]()
+  * [Redis](Redis)
   * [Kafka]()
   * [Zookeeper]()
   * [Flume]()
