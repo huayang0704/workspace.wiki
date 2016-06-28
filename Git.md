@@ -1,3 +1,5 @@
+***
+* [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
 * fatal: Authentication failed for 'http://huayang:Huay0704@git.intra.weibo.com/datastrategy/weistreamng.git/'
 
@@ -16,7 +18,6 @@
 * 需要先pull才能push
  * git pull
  * git push origin feedback
-
 
 
 
