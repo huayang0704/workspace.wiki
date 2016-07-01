@@ -27,7 +27,7 @@
 ***
 
 * 后台运行程序
-  * nohup ping www.ibm.com &
+  * nohup ping www.ibm.com &      
 ***
 * nc 传输文件
   * 先启动接受文件的主机: nc -l 4444 >/path/filename.txt
