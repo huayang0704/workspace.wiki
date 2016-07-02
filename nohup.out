@@ -1,0 +1,91 @@
+[2016-07-01 10:34:30] INFO  WEBrick 1.3.1
+[2016-07-01 10:34:30] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-07-01 10:34:30] INFO  WEBrick::HTTPServer#start: pid=568 port=4567
+== Sinatra has ended his set (crowd applauds)
+[2016-07-01 10:34:32] INFO  going to shutdown ...
+[2016-07-01 10:34:32] INFO  WEBrick::HTTPServer#start done.
+[2016-07-01 10:34:39] INFO  WEBrick 1.3.1
+[2016-07-01 10:34:39] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-07-01 10:34:39] INFO  WEBrick::HTTPServer#start: pid=570 port=4567
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /Git HTTP/1.1" 200 6553
+- -> /Git
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Git -> /css/gollum.css
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Git -> /css/dialog.css
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Git -> /css/print.css
+http://127.0.0.1:4567/Git -> /javascript/mousetrap.min.js
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Git -> /css/template.css
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Git -> /css/editor.css
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Git -> /javascript/jquery-1.7.2.min.js
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Git -> /javascript/gollum.js
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Git -> /javascript/editor/gollum.editor.js
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Git -> /javascript/gollum.dialog.js
+http://127.0.0.1:4567/Git -> /javascript/gollum.placeholder.js
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Git -> /images/icon-sprite.png
+localhost - - [01/Jul/2016:10:34:42 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Git -> /images/dirty-shade.png
+localhost - - [01/Jul/2016:10:34:51 CST] "GET /Linux HTTP/1.1" 200 6863
+http://127.0.0.1:4567/Git -> /Linux
+localhost - - [01/Jul/2016:10:35:02 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [01/Jul/2016:10:35:03 CST] "GET /edit/Linux HTTP/1.1" 200 7955
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [01/Jul/2016:10:35:03 CST] "GET /javascript/editor/langs/markdown.js?_=1467340503690 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1467340503690
+localhost - - [01/Jul/2016:10:35:13 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [01/Jul/2016:10:35:13 CST] "GET /Linux HTTP/1.1" 200 6873
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [01/Jul/2016:15:15:09 CST] "GET /Linux HTTP/1.1" 200 6873
+http://127.0.0.1:4567/Linux -> /Linux
+localhost - - [01/Jul/2016:15:15:10 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /favicon.ico
+localhost - - [01/Jul/2016:15:15:10 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Linux -> /create/favicon.ico
+localhost - - [01/Jul/2016:15:15:19 CST] "GET /Shell HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /Shell
+localhost - - [01/Jul/2016:15:15:19 CST] "GET /create/Shell HTTP/1.1" 200 6603
+http://127.0.0.1:4567/Linux -> /create/Shell
+localhost - - [01/Jul/2016:15:15:19 CST] "GET /javascript/editor/langs/markdown.js?_=1467357319593 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Shell -> /javascript/editor/langs/markdown.js?_=1467357319593
+localhost - - [01/Jul/2016:15:16:55 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/Shell -> /create
+localhost - - [01/Jul/2016:15:16:55 CST] "GET /Shell HTTP/1.1" 200 5687
+http://127.0.0.1:4567/create/Shell -> /Shell
+localhost - - [01/Jul/2016:15:17:02 CST] "GET /edit/Shell HTTP/1.1" 200 7274
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:02 CST] "GET /javascript/editor/langs/markdown.js?_=1467357422822 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467357422822
+localhost - - [01/Jul/2016:15:17:12 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:12 CST] "GET /Shell HTTP/1.1" 200 5706
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [01/Jul/2016:15:17:16 CST] "GET /edit/Shell HTTP/1.1" 200 7285
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:16 CST] "GET /javascript/editor/langs/markdown.js?_=1467357436377 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467357436377
+localhost - - [01/Jul/2016:15:17:26 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:26 CST] "GET /Shell HTTP/1.1" 200 5718
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [01/Jul/2016:15:17:32 CST] "GET /edit/Shell HTTP/1.1" 200 7288
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:32 CST] "GET /javascript/editor/langs/markdown.js?_=1467357452678 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467357452678
+localhost - - [01/Jul/2016:15:17:39 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [01/Jul/2016:15:17:39 CST] "GET /Shell HTTP/1.1" 200 5722
+http://127.0.0.1:4567/edit/Shell -> /Shell
