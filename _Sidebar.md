@@ -16,6 +16,7 @@
 * [Component]()
   * [Hadoop]()
   * [Hive](Hive)
+    * [SQL_sequence](Hive_SQL_sequence)
   * [Spark]()
     * [目标](Spark_goal)
     * [参考](Spark_reference)
