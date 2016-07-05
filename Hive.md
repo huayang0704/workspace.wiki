@@ -5,5 +5,9 @@
 * 执行hql文件
   * hive --hivevar dt=20160622 "test.hql"
 
+* 行转列
+```
+
+```
 
 ***
