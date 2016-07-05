@@ -89,3 +89,303 @@ localhost - - [01/Jul/2016:15:17:39 CST] "POST /edit/Shell HTTP/1.1" 303 0
 http://127.0.0.1:4567/edit/Shell -> /edit/Shell
 localhost - - [01/Jul/2016:15:17:39 CST] "GET /Shell HTTP/1.1" 200 5722
 http://127.0.0.1:4567/edit/Shell -> /Shell
+[2016-07-05 16:40:14] INFO  WEBrick 1.3.1
+[2016-07-05 16:40:14] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-07-05 16:40:14] INFO  WEBrick::HTTPServer#start: pid=5621 port=4567
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /Home HTTP/1.1" 200 5765
+http://127.0.0.1:4567/Shell -> /Home
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /css/gollum.css
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /css/editor.css HTTP/1.1" 304 0
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /css/print.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /css/print.css
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /javascript/jquery-1.7.2.min.js
+http://127.0.0.1:4567/Git -> /css/editor.css
+http://127.0.0.1:4567/Git -> /javascript/mousetrap.min.js
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /css/dialog.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /css/dialog.css
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /css/template.css HTTP/1.1" 304 0
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /css/template.css
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /javascript/editor/gollum.editor.js
+http://127.0.0.1:4567/Git -> /javascript/gollum.js
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /javascript/gollum.dialog.js
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /javascript/gollum.placeholder.js
+localhost - - [05/Jul/2016:16:41:19 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /images/icon-sprite.png
+localhost - - [05/Jul/2016:16:41:20 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 304 0
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [05/Jul/2016:16:41:25 CST] "GET /Home HTTP/1.1" 200 5765
+http://127.0.0.1:4567/Home -> /Home
+localhost - - [05/Jul/2016:16:44:55 CST] "GET /Linux HTTP/1.1" 200 6873
+http://127.0.0.1:4567/Home -> /Linux
+localhost - - [05/Jul/2016:16:44:55 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git -> /images/dirty-shade.png
+localhost - - [05/Jul/2016:16:45:19 CST] "GET /Linux HTTP/1.1" 200 6873
+http://127.0.0.1:4567/Linux -> /Linux
+localhost - - [05/Jul/2016:16:45:35 CST] "GET /Shell HTTP/1.1" 200 5722
+http://127.0.0.1:4567/Linux -> /Shell
+localhost - - [05/Jul/2016:16:45:43 CST] "GET /fileview HTTP/1.1" 200 2561
+http://127.0.0.1:4567/Shell -> /fileview
+localhost - - [05/Jul/2016:16:45:43 CST] "GET /css/_styles.css HTTP/1.1" 200 2802
+http://127.0.0.1:4567/fileview -> /css/_styles.css
+localhost - - [05/Jul/2016:16:45:43 CST] "GET /images/fileview/document.png HTTP/1.1" 200 177
+http://127.0.0.1:4567/fileview -> /images/fileview/document.png
+localhost - - [05/Jul/2016:16:45:46 CST] "GET /Shell HTTP/1.1" 200 5722
+http://127.0.0.1:4567/fileview -> /Shell
+localhost - - [05/Jul/2016:16:45:54 CST] "GET /Shell HTTP/1.1" 200 5722
+http://127.0.0.1:4567/Shell -> /Shell
+localhost - - [05/Jul/2016:16:45:59 CST] "GET /edit/Shell HTTP/1.1" 200 7289
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:16:45:59 CST] "GET /javascript/editor/langs/markdown.js?_=1467708359399 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467708359399
+localhost - - [05/Jul/2016:16:46:58 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:16:46:58 CST] "GET /Shell HTTP/1.1" 200 5712
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [05/Jul/2016:16:47:02 CST] "GET /fileview HTTP/1.1" 200 2561
+http://127.0.0.1:4567/Shell -> /fileview
+localhost - - [05/Jul/2016:16:47:14 CST] "GET /Shell_array HTTP/1.1" 302 0
+http://127.0.0.1:4567/Shell -> /Shell_array
+localhost - - [05/Jul/2016:16:47:14 CST] "GET /create/Shell_array HTTP/1.1" 200 6621
+http://127.0.0.1:4567/Shell -> /create/Shell_array
+localhost - - [05/Jul/2016:16:47:14 CST] "GET /javascript/editor/langs/markdown.js?_=1467708434603 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Shell_array -> /javascript/editor/langs/markdown.js?_=1467708434603
+localhost - - [05/Jul/2016:17:05:23 CST] "POST /preview HTTP/1.1" 200 6299
+http://127.0.0.1:4567/create/Shell_array -> /preview
+localhost - - [05/Jul/2016:17:08:21 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/Shell_array -> /create
+localhost - - [05/Jul/2016:17:08:21 CST] "GET /Shell-array HTTP/1.1" 200 6684
+http://127.0.0.1:4567/create/Shell_array -> /Shell-array
+localhost - - [05/Jul/2016:17:08:43 CST] "GET /Shell-array HTTP/1.1" 200 6684
+http://127.0.0.1:4567/Shell-array -> /Shell-array
+localhost - - [05/Jul/2016:17:08:52 CST] "GET /Shell-array HTTP/1.1" 200 6684
+http://127.0.0.1:4567/Shell-array -> /Shell-array
+localhost - - [05/Jul/2016:17:09:01 CST] "GET /edit/Shell-array HTTP/1.1" 200 7962
+http://127.0.0.1:4567/Shell-array -> /edit/Shell-array
+localhost - - [05/Jul/2016:17:09:01 CST] "GET /javascript/editor/langs/markdown.js?_=1467709741898 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell-array -> /javascript/editor/langs/markdown.js?_=1467709741898
+localhost - - [05/Jul/2016:17:09:15 CST] "POST /edit/Shell-array HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell-array -> /edit/Shell-array
+localhost - - [05/Jul/2016:17:09:15 CST] "GET /Shell-array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/edit/Shell-array -> /Shell-array
+localhost - - [05/Jul/2016:17:09:18 CST] "GET /Home HTTP/1.1" 200 5770
+http://127.0.0.1:4567/Shell-array -> /Home
+localhost - - [05/Jul/2016:17:09:21 CST] "GET /Shell HTTP/1.1" 200 5717
+http://127.0.0.1:4567/Home -> /Shell
+localhost - - [05/Jul/2016:17:09:24 CST] "GET /Shell_array HTTP/1.1" 302 0
+http://127.0.0.1:4567/Shell -> /Shell_array
+localhost - - [05/Jul/2016:17:09:24 CST] "GET /create/Shell_array HTTP/1.1" 200 6621
+http://127.0.0.1:4567/Shell -> /create/Shell_array
+localhost - - [05/Jul/2016:17:09:24 CST] "GET /javascript/editor/langs/markdown.js?_=1467709764521 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Shell_array -> /javascript/editor/langs/markdown.js?_=1467709764521
+localhost - - [05/Jul/2016:17:09:36 CST] "GET /fileview HTTP/1.1" 200 2648
+http://127.0.0.1:4567/Shell -> /fileview
+localhost - - [05/Jul/2016:17:09:47 CST] "GET /edit/Shell HTTP/1.1" 200 7306
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:09:47 CST] "GET /javascript/editor/langs/markdown.js?_=1467709787859 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467709787859
+localhost - - [05/Jul/2016:17:09:55 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:09:55 CST] "GET /Shell HTTP/1.1" 200 5717
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [05/Jul/2016:17:09:58 CST] "GET /Shell_array HTTP/1.1" 302 0
+http://127.0.0.1:4567/Shell -> /Shell_array
+localhost - - [05/Jul/2016:17:09:58 CST] "GET /create/Shell_array HTTP/1.1" 200 6621
+http://127.0.0.1:4567/Shell -> /create/Shell_array
+localhost - - [05/Jul/2016:17:09:58 CST] "GET /javascript/editor/langs/markdown.js?_=1467709798497 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Shell_array -> /javascript/editor/langs/markdown.js?_=1467709798497
+localhost - - [05/Jul/2016:17:10:02 CST] "GET /fileview HTTP/1.1" 200 2648
+http://127.0.0.1:4567/Shell -> /fileview
+localhost - - [05/Jul/2016:17:10:06 CST] "GET /Shell-array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/fileview -> /Shell-array
+localhost - - [05/Jul/2016:17:10:09 CST] "GET /edit/Shell-array HTTP/1.1" 200 7967
+http://127.0.0.1:4567/Shell-array -> /edit/Shell-array
+localhost - - [05/Jul/2016:17:10:09 CST] "GET /javascript/editor/langs/markdown.js?_=1467709809700 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell-array -> /javascript/editor/langs/markdown.js?_=1467709809700
+localhost - - [05/Jul/2016:17:10:27 CST] "GET /Shell-array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/edit/Shell-array -> /Shell-array
+localhost - - [05/Jul/2016:17:10:33 CST] "GET / HTTP/1.1" 302 0
+http://127.0.0.1:4567/Shell-array -> /
+localhost - - [05/Jul/2016:17:10:33 CST] "GET /Home HTTP/1.1" 200 5770
+http://127.0.0.1:4567/Shell-array -> /Home
+localhost - - [05/Jul/2016:17:10:34 CST] "GET /pages HTTP/1.1" 200 3766
+http://127.0.0.1:4567/Home -> /pages
+localhost - - [05/Jul/2016:17:10:42 CST] "GET /Shell-array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/pages -> /Shell-array
+localhost - - [05/Jul/2016:17:10:53 CST] "POST /rename/Shell-array HTTP/1.1" 303 0
+http://127.0.0.1:4567/Shell-array -> /rename/Shell-array
+localhost - - [05/Jul/2016:17:10:53 CST] "GET /Shell_array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/Shell-array -> /Shell_array
+localhost - - [05/Jul/2016:17:10:56 CST] "GET / HTTP/1.1" 302 0
+http://127.0.0.1:4567/Shell_array -> /
+localhost - - [05/Jul/2016:17:10:56 CST] "GET /Home HTTP/1.1" 200 5770
+http://127.0.0.1:4567/Shell_array -> /Home
+localhost - - [05/Jul/2016:17:10:59 CST] "GET /Shell HTTP/1.1" 200 5717
+http://127.0.0.1:4567/Home -> /Shell
+localhost - - [05/Jul/2016:17:11:00 CST] "GET /Shell_array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/Shell -> /Shell_array
+localhost - - [05/Jul/2016:17:11:05 CST] "GET /Shell HTTP/1.1" 200 5717
+http://127.0.0.1:4567/Shell_array -> /Shell
+localhost - - [05/Jul/2016:17:11:11 CST] "GET /edit/Shell HTTP/1.1" 200 7306
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:11:11 CST] "GET /javascript/editor/langs/markdown.js?_=1467709871171 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467709871171
+localhost - - [05/Jul/2016:17:43:21 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:43:21 CST] "GET /Shell HTTP/1.1" 200 6012
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [05/Jul/2016:17:43:50 CST] "GET /Shell HTTP/1.1" 200 6012
+http://127.0.0.1:4567/Shell -> /Shell
+localhost - - [05/Jul/2016:17:43:53 CST] "GET /edit/Shell HTTP/1.1" 200 7538
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:43:53 CST] "GET /javascript/editor/langs/markdown.js?_=1467711833363 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467711833363
+localhost - - [05/Jul/2016:17:44:26 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:44:26 CST] "GET /Shell HTTP/1.1" 200 6107
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [05/Jul/2016:17:44:32 CST] "GET /edit/Shell HTTP/1.1" 200 7592
+http://127.0.0.1:4567/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:44:32 CST] "GET /javascript/editor/langs/markdown.js?_=1467711872959 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Shell -> /javascript/editor/langs/markdown.js?_=1467711872959
+localhost - - [05/Jul/2016:17:44:36 CST] "POST /edit/Shell HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Shell -> /edit/Shell
+localhost - - [05/Jul/2016:17:44:36 CST] "GET /Shell HTTP/1.1" 200 6111
+http://127.0.0.1:4567/edit/Shell -> /Shell
+localhost - - [05/Jul/2016:17:44:40 CST] "GET /Shell_array HTTP/1.1" 200 6689
+http://127.0.0.1:4567/Shell -> /Shell_array
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /Home HTTP/1.1" 200 5770
+- -> /Home
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /Home HTTP/1.1" 200 5770
+- -> /Home
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:18:32:33 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:18:32:34 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [05/Jul/2016:18:32:34 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [05/Jul/2016:23:00:33 CST] "GET /Home HTTP/1.1" 200 5770
+http://127.0.0.1:4567/Shell_array -> /Home
+localhost - - [05/Jul/2016:23:00:33 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:23:00:33 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [05/Jul/2016:23:00:33 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [05/Jul/2016:23:00:33 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [05/Jul/2016:23:00:39 CST] "GET /edit/Home HTTP/1.1" 200 7284
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:00:39 CST] "GET /javascript/editor/langs/markdown.js?_=1467730839422 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1467730839422
+localhost - - [05/Jul/2016:23:00:59 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:00:59 CST] "GET /Home HTTP/1.1" 200 7458
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [05/Jul/2016:23:01:05 CST] "GET /Home HTTP/1.1" 200 7458
+http://127.0.0.1:4567/Home -> /Home
+localhost - - [05/Jul/2016:23:01:08 CST] "GET /edit/Home HTTP/1.1" 200 7972
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:01:08 CST] "GET /javascript/editor/langs/markdown.js?_=1467730868724 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1467730868724
+localhost - - [05/Jul/2016:23:22:25 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:22:25 CST] "GET /Home HTTP/1.1" 200 7470
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [05/Jul/2016:23:22:28 CST] "GET /Home HTTP/1.1" 200 7470
+http://127.0.0.1:4567/Home -> /Home
+localhost - - [05/Jul/2016:23:22:31 CST] "GET /edit/Home HTTP/1.1" 200 7975
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:22:31 CST] "GET /javascript/editor/langs/markdown.js?_=1467732151395 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1467732151395
+localhost - - [05/Jul/2016:23:22:38 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:22:38 CST] "GET /Home HTTP/1.1" 200 7476
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [05/Jul/2016:23:22:50 CST] "GET /edit/Home HTTP/1.1" 200 7981
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:22:50 CST] "GET /javascript/editor/langs/markdown.js?_=1467732170441 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1467732170441
+localhost - - [05/Jul/2016:23:22:56 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [05/Jul/2016:23:22:56 CST] "GET /Home HTTP/1.1" 200 7456
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [05/Jul/2016:23:32:43 CST] "GET /Hive HTTP/1.1" 200 5878
+http://127.0.0.1:4567/Home -> /Hive
+localhost - - [05/Jul/2016:23:33:06 CST] "GET /edit/Hive HTTP/1.1" 200 7413
+http://127.0.0.1:4567/Hive -> /edit/Hive
+localhost - - [05/Jul/2016:23:33:06 CST] "GET /javascript/editor/langs/markdown.js?_=1467732786554 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive -> /javascript/editor/langs/markdown.js?_=1467732786554
+localhost - - [05/Jul/2016:23:33:31 CST] "POST /edit/Hive HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive -> /edit/Hive
+localhost - - [05/Jul/2016:23:33:31 CST] "GET /Hive HTTP/1.1" 200 5915
+http://127.0.0.1:4567/edit/Hive -> /Hive
+localhost - - [05/Jul/2016:23:39:13 CST] "GET /Hive_SQL_sequence HTTP/1.1" 302 0
+http://127.0.0.1:4567/Hive -> /Hive_SQL_sequence
+localhost - - [05/Jul/2016:23:39:13 CST] "GET /create/Hive_SQL_sequence HTTP/1.1" 200 6639
+http://127.0.0.1:4567/Hive -> /create/Hive_SQL_sequence
+localhost - - [05/Jul/2016:23:39:13 CST] "GET /javascript/editor/langs/markdown.js?_=1467733153377 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /javascript/editor/langs/markdown.js?_=1467733153377
+localhost - - [05/Jul/2016:23:39:22 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /create
+localhost - - [05/Jul/2016:23:39:22 CST] "GET /Hive-SQL-sequence HTTP/1.1" 200 5735
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:39:52 CST] "GET /edit/Hive-SQL-sequence HTTP/1.1" 200 7371
+http://127.0.0.1:4567/Hive-SQL-sequence -> /edit/Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:39:52 CST] "GET /javascript/editor/langs/markdown.js?_=1467733192574 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /javascript/editor/langs/markdown.js?_=1467733192574
+localhost - - [05/Jul/2016:23:40:32 CST] "POST /edit/Hive-SQL-sequence HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /edit/Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:40:32 CST] "GET /Hive-SQL-sequence HTTP/1.1" 200 5834
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:40:35 CST] "GET /Hive_SQL_sequence HTTP/1.1" 302 0
+http://127.0.0.1:4567/Hive-SQL-sequence -> /Hive_SQL_sequence
+localhost - - [05/Jul/2016:23:40:35 CST] "GET /create/Hive_SQL_sequence HTTP/1.1" 200 6639
+http://127.0.0.1:4567/Hive-SQL-sequence -> /create/Hive_SQL_sequence
+localhost - - [05/Jul/2016:23:40:35 CST] "GET /javascript/editor/langs/markdown.js?_=1467733235415 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /javascript/editor/langs/markdown.js?_=1467733235415
+localhost - - [05/Jul/2016:23:42:15 CST] "POST /create HTTP/1.1" 200 1561
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /create
+localhost - - [05/Jul/2016:23:42:27 CST] "POST /preview HTTP/1.1" 200 6875
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /preview
+localhost - - [05/Jul/2016:23:42:42 CST] "POST /create HTTP/1.1" 200 1561
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /create
+localhost - - [05/Jul/2016:23:42:53 CST] "POST /create HTTP/1.1" 200 1561
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /create
+localhost - - [05/Jul/2016:23:43:06 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /create
+localhost - - [05/Jul/2016:23:43:06 CST] "GET /Hive-SQL-sequence-1 HTTP/1.1" 200 7301
+http://127.0.0.1:4567/create/Hive_SQL_sequence -> /Hive-SQL-sequence-1
+localhost - - [05/Jul/2016:23:43:14 CST] "GET /fileview HTTP/1.1" 200 2850
+http://127.0.0.1:4567/Hive-SQL-sequence-1 -> /fileview
+localhost - - [05/Jul/2016:23:43:20 CST] "GET /Hive-SQL-sequence HTTP/1.1" 200 5834
+http://127.0.0.1:4567/fileview -> /Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:43:32 CST] "GET /edit/Hive-SQL-sequence HTTP/1.1" 200 7410
+http://127.0.0.1:4567/Hive-SQL-sequence -> /edit/Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:43:32 CST] "GET /javascript/editor/langs/markdown.js?_=1467733412810 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /javascript/editor/langs/markdown.js?_=1467733412810
+localhost - - [05/Jul/2016:23:43:46 CST] "POST /edit/Hive-SQL-sequence HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /edit/Hive-SQL-sequence
+localhost - - [05/Jul/2016:23:43:46 CST] "GET /Hive-SQL-sequence HTTP/1.1" 200 7287
+http://127.0.0.1:4567/edit/Hive-SQL-sequence -> /Hive-SQL-sequence
