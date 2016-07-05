@@ -10,4 +10,7 @@ function test()
 STR="I am a software engineer"
 test "$STR"
 ```
+
+* shell脚本调用shell脚本
+  * cd path ./test.sh
 ***
