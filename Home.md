@@ -1,8 +1,9 @@
-**认真对待每一个梦想**
+***
 
 ```
- System.out.println("Hello World");
-
+ System.out.println("认真对待每一个梦想");
+ print("认真对待每一个梦想")
+ echo "认真对待每一个梦想"
 ```
 
                                         +-----------------+
