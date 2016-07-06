@@ -12,3 +12,8 @@ for (id,content_dict) in zip(ids,content_list):
                     list.append(d)
 
 ```
+
+* 时间
+```
+start = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+```
