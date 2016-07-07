@@ -16,7 +16,7 @@ ab -c 50 -n 10000 http://localhost:8080/feed/personal_feed.json?source=134217728
    * Time taken for tests:   5.865 seconds 测试的时间
    * Complete requests:      10000 完成的请求数
    * Failed requests:        0  失败的请求数
-   * Requests per second:    1704.95 [#/sec] (mean) <font color=red>每秒钟处理的请求数</font>             
+   * Requests per second:    1704.95 [#/sec] (mean) <font color=#999999>每秒钟处理的请求数</font>             
    * Time per request:       29.326 [ms] (mean) <font color=red>每个请求平均耗时</font> 
    * Time per request:       0.587 [ms] (mean, across all concurrent requests) 每个链接请求实际运行时间的平均值
    * 50%     23     
