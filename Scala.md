@@ -4,7 +4,6 @@
 
 * [Scala简介](ScalaIntroduction)
   * [SBT]()
-  *
 * [更简洁,更强大]()
   * [偏函数]()
   * 
