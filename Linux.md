@@ -4,6 +4,8 @@
 
 ***
 
+* [ab test](LinuxAbTest)
+
 * curl
   * get请求&指定编码
     * curl -H "Content-Type:text/html;charset=UTF-8" "http://test"
