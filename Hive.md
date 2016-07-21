@@ -10,4 +10,11 @@
 
 ```
 
+* 设置任务名字
+```
+set mapred.job.queue.name=mbu-mobile-userprofile-off;
+set mapred.job.name=browser_play_video_${day}_xuehaixia;
+（set mapred.job.priority=VERY_HIGH;）
+```
+
 ***
