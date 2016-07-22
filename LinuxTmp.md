@@ -33,9 +33,26 @@
 
 * 后台运行程序
   * nohup ping www.ibm.com &      
+
 ***
 * nc 传输文件
   * 先启动接受文件的主机: nc -l 4444 >/path/filename.txt
   * 再传递文件的主机: nc hostname 4444 <filename.txt
 ***
-* 
+
+* 修改属主
+  * n hsudo chowadoop:hadoop huayang
+
+* rsync
+  * 将本地文件拷贝到远程rsync服务器
+    * rsync -av test.txt username@10.77.16.104::data (::data可以在rsync配置文件查看具体路径) 
+  * 从远程rsync服务器拷贝文件到本地
+    * rsync -av  root@192.168.78.192::www  /databack
+  * 无密码同步远程文件
+    * 创建一个文件如rsync.secrets
+    * 内容为：datasys(密码)
+    * 命令： sudo rsync -avz --password-file=/etc/rsyncd.secrets /data1/huayang/top_tag/data/origin datasys@10.77.136.83::input_hotmblog -r （-r表示同步目录）
+
+
+
+***
