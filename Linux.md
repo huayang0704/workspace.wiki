@@ -4,6 +4,7 @@
 
 * [Linux常用命令](LinuxTmp)
   * [ssh无密码验证](LinuxSSH)
+  * [压缩&解压](LinuxCompress)
 * [Linux Shell]()
   * [Shell脚本编程基础]()
   * [高级Shell脚本编程]()
