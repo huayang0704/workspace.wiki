@@ -759,3 +759,432 @@ localhost - - [08/Jul/2016:11:53:05 CST] "GET /LinuxAbTest HTTP/1.1" 200 8027
 http://127.0.0.1:4567/LinuxAbTest -> /LinuxAbTest
 localhost - - [08/Jul/2016:11:53:14 CST] "GET /Scala HTTP/1.1" 200 8298
 http://127.0.0.1:4567/LinuxAbTest -> /Scala
+localhost - - [08/Jul/2016:23:01:13 CST] "GET / HTTP/1.1" 302 0
+http://127.0.0.1:4567/Scala -> /
+localhost - - [08/Jul/2016:23:01:13 CST] "GET /Home HTTP/1.1" 200 6771
+http://127.0.0.1:4567/Scala -> /Home
+== Sinatra has ended his set (crowd applauds)
+[2016-07-09 12:25:25] INFO  going to shutdown ...
+[2016-07-09 12:25:25] INFO  WEBrick::HTTPServer#start done.
+[2016-07-13 17:43:25] INFO  WEBrick 1.3.1
+[2016-07-13 17:43:25] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-07-13 17:43:25] INFO  WEBrick::HTTPServer#start: pid=1695 port=4567
+localhost - - [13/Jul/2016:17:43:28 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /css/dialog.css
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [13/Jul/2016:17:43:28 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [13/Jul/2016:17:44:01 CST] "GET /Hive HTTP/1.1" 200 6020
+http://127.0.0.1:4567/Home -> /Hive
+localhost - - [13/Jul/2016:17:44:12 CST] "GET /edit/Hive HTTP/1.1" 200 7479
+http://127.0.0.1:4567/Hive -> /edit/Hive
+localhost - - [13/Jul/2016:17:44:12 CST] "GET /javascript/editor/langs/markdown.js?_=1468403052293 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive -> /javascript/editor/langs/markdown.js?_=1468403052293
+localhost - - [13/Jul/2016:17:44:20 CST] "POST /edit/Hive HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive -> /edit/Hive
+localhost - - [13/Jul/2016:17:44:20 CST] "GET /Hive HTTP/1.1" 200 6023
+http://127.0.0.1:4567/edit/Hive -> /Hive
+localhost - - [15/Jul/2016:11:10:44 CST] "GET /Linux HTTP/1.1" 200 6130
+http://127.0.0.1:4567/Hive -> /Linux
+localhost - - [15/Jul/2016:11:10:46 CST] "GET /LinuxTmp HTTP/1.1" 200 7064
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [15/Jul/2016:11:10:56 CST] "GET /Linux HTTP/1.1" 200 6130
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [15/Jul/2016:11:10:56 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [15/Jul/2016:11:11:04 CST] "GET /LinuxTmp HTTP/1.1" 200 7064
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [15/Jul/2016:16:27:25 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [15/Jul/2016:16:27:25 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+[2016-07-15 16:27:26] ERROR Errno::ECONNRESET: Connection reset by peer
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `eof?'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `run'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/server.rb:295:in `block in start_thread'
+localhost - - [15/Jul/2016:16:27:50 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [15/Jul/2016:16:27:50 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [15/Jul/2016:16:27:51 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [15/Jul/2016:16:27:51 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [15/Jul/2016:16:45:20 CST] "GET /Linux HTTP/1.1" 200 6130
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [15/Jul/2016:16:45:22 CST] "GET /LinuxTmp HTTP/1.1" 200 7064
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [15/Jul/2016:16:48:18 CST] "GET /edit/LinuxTmp HTTP/1.1" 200 8063
+http://127.0.0.1:4567/LinuxTmp -> /edit/LinuxTmp
+localhost - - [15/Jul/2016:16:48:18 CST] "GET /javascript/editor/langs/markdown.js?_=1468572498400 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxTmp -> /javascript/editor/langs/markdown.js?_=1468572498400
+localhost - - [15/Jul/2016:16:48:53 CST] "POST /edit/LinuxTmp HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxTmp -> /edit/LinuxTmp
+localhost - - [15/Jul/2016:16:48:53 CST] "GET /LinuxTmp HTTP/1.1" 200 7157
+http://127.0.0.1:4567/edit/LinuxTmp -> /LinuxTmp
+localhost - - [17/Jul/2016:19:04:41 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [17/Jul/2016:19:04:42 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [17/Jul/2016:19:06:49 CST] "GET /Home HTTP/1.1" 200 6771
+http://127.0.0.1:4567/LinuxTmp -> /Home
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Home -> /favicon.ico
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Home -> /create/favicon.ico
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [17/Jul/2016:19:06:53 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [19/Jul/2016:14:49:47 CST] "GET / HTTP/1.1" 302 0
+- -> /
+[2016-07-19 14:49:47] ERROR Errno::ECONNRESET: Connection reset by peer
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `eof?'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `run'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/server.rb:295:in `block in start_thread'
+localhost - - [19/Jul/2016:14:50:36 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [20/Jul/2016:15:13:04 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [20/Jul/2016:15:13:04 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /css/editor.css HTTP/1.1" 304 0
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+localhost - - [20/Jul/2016:15:13:05 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [20/Jul/2016:15:13:11 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [20/Jul/2016:15:13:11 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /Hive HTTP/1.1" 200 6023
+http://127.0.0.1:4567/Home -> /Hive
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /css/print.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /css/editor.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /css/dialog.css HTTP/1.1" 304 0
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+http://127.0.0.1:4567/Home -> /css/dialog.css
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [21/Jul/2016:10:34:10 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [21/Jul/2016:10:34:16 CST] "GET /Hive_SQL_sequence HTTP/1.1" 200 7295
+http://127.0.0.1:4567/Hive -> /Hive_SQL_sequence
+localhost - - [21/Jul/2016:10:34:23 CST] "GET /Hive HTTP/1.1" 200 6023
+http://127.0.0.1:4567/Hive_SQL_sequence -> /Hive
+localhost - - [21/Jul/2016:10:34:25 CST] "GET /edit/Hive HTTP/1.1" 200 7482
+http://127.0.0.1:4567/Hive -> /edit/Hive
+localhost - - [21/Jul/2016:10:34:25 CST] "GET /javascript/editor/langs/markdown.js?_=1469068465258 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive -> /javascript/editor/langs/markdown.js?_=1469068465258
+localhost - - [21/Jul/2016:10:35:19 CST] "POST /edit/Hive HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive -> /edit/Hive
+localhost - - [21/Jul/2016:10:35:19 CST] "GET /Hive HTTP/1.1" 200 6233
+http://127.0.0.1:4567/edit/Hive -> /Hive
+localhost - - [21/Jul/2016:10:35:31 CST] "GET /edit/Hive HTTP/1.1" 200 7664
+http://127.0.0.1:4567/Hive -> /edit/Hive
+localhost - - [21/Jul/2016:10:35:31 CST] "GET /javascript/editor/langs/markdown.js?_=1469068531156 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Hive -> /javascript/editor/langs/markdown.js?_=1469068531156
+localhost - - [21/Jul/2016:10:35:37 CST] "POST /edit/Hive HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Hive -> /edit/Hive
+localhost - - [21/Jul/2016:10:35:37 CST] "GET /Hive HTTP/1.1" 200 6247
+http://127.0.0.1:4567/edit/Hive -> /Hive
+localhost - - [21/Jul/2016:10:46:48 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [21/Jul/2016:10:46:48 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+[2016-07-21 10:46:48] ERROR Errno::ECONNRESET: Connection reset by peer
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `eof?'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `run'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/server.rb:295:in `block in start_thread'
+localhost - - [21/Jul/2016:11:32:26 CST] "GET /Mac HTTP/1.1" 200 6276
+http://127.0.0.1:4567/Hive -> /Mac
+localhost - - [21/Jul/2016:11:32:28 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 304 0
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [21/Jul/2016:11:32:31 CST] "GET /edit/Mac HTTP/1.1" 200 7635
+http://127.0.0.1:4567/Mac -> /edit/Mac
+localhost - - [21/Jul/2016:11:32:31 CST] "GET /javascript/editor/langs/markdown.js?_=1469071951612 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Mac -> /javascript/editor/langs/markdown.js?_=1469071951612
+localhost - - [21/Jul/2016:11:33:03 CST] "POST /edit/Mac HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Mac -> /edit/Mac
+localhost - - [21/Jul/2016:11:33:03 CST] "GET /Mac HTTP/1.1" 200 6323
+http://127.0.0.1:4567/edit/Mac -> /Mac
+localhost - - [21/Jul/2016:16:47:51 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [21/Jul/2016:16:47:51 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+[2016-07-21 16:47:51] ERROR Errno::ECONNRESET: Connection reset by peer
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `eof?'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `run'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/server.rb:295:in `block in start_thread'
+localhost - - [21/Jul/2016:17:06:00 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [21/Jul/2016:17:06:00 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [22/Jul/2016:10:12:04 CST] "GET /Linux HTTP/1.1" 200 6130
+- -> /Linux
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /Linux HTTP/1.1" 200 6130
+- -> /Linux
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:10:12:05 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [22/Jul/2016:10:12:06 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [22/Jul/2016:10:12:09 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [22/Jul/2016:10:12:09 CST] "GET /Home HTTP/1.1" 200 6771
+- -> /Home
+[2016-07-22 10:12:09] ERROR Errno::ECONNRESET: Connection reset by peer
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `eof?'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/httpserver.rb:80:in `run'
+	/System/Library/Frameworks/Ruby.framework/Versions/2.0/usr/lib/ruby/2.0.0/webrick/server.rb:295:in `block in start_thread'
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /Mac HTTP/1.1" 200 6323
+http://127.0.0.1:4567/Mac -> /Mac
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Mac -> /favicon.ico
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Mac -> /create/favicon.ico
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [22/Jul/2016:11:03:36 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [22/Jul/2016:11:03:47 CST] "GET /Mac HTTP/1.1" 200 6323
+http://127.0.0.1:4567/Mac -> /Mac
+localhost - - [22/Jul/2016:11:03:51 CST] "GET /fileview HTTP/1.1" 200 3099
+http://127.0.0.1:4567/Mac -> /fileview
+localhost - - [22/Jul/2016:11:03:51 CST] "GET /css/_styles.css HTTP/1.1" 200 2802
+http://127.0.0.1:4567/fileview -> /css/_styles.css
+localhost - - [22/Jul/2016:11:03:51 CST] "GET /images/fileview/document.png HTTP/1.1" 200 177
+http://127.0.0.1:4567/fileview -> /images/fileview/document.png
+localhost - - [22/Jul/2016:11:04:05 CST] "GET /HBase HTTP/1.1" 302 0
+http://127.0.0.1:4567/Mac -> /HBase
+localhost - - [22/Jul/2016:11:04:05 CST] "GET /create/HBase HTTP/1.1" 200 6603
+http://127.0.0.1:4567/Mac -> /create/HBase
+localhost - - [22/Jul/2016:11:04:05 CST] "GET /javascript/editor/langs/markdown.js?_=1469156645128 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/HBase -> /javascript/editor/langs/markdown.js?_=1469156645128
+localhost - - [22/Jul/2016:11:06:11 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/HBase -> /create
+localhost - - [22/Jul/2016:11:06:11 CST] "GET /HBase HTTP/1.1" 200 5748
+http://127.0.0.1:4567/create/HBase -> /HBase
+localhost - - [22/Jul/2016:11:06:18 CST] "GET /Home HTTP/1.1" 200 6771
+http://127.0.0.1:4567/HBase -> /Home
+localhost - - [22/Jul/2016:11:06:21 CST] "GET /edit/Home HTTP/1.1" 200 8381
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [22/Jul/2016:11:06:21 CST] "GET /javascript/editor/langs/markdown.js?_=1469156781303 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1469156781303
+localhost - - [22/Jul/2016:11:06:33 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [22/Jul/2016:11:06:33 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [22/Jul/2016:11:06:52 CST] "GET /Hive HTTP/1.1" 200 6252
+http://127.0.0.1:4567/Home -> /Hive
+localhost - - [22/Jul/2016:11:06:57 CST] "GET /Hive_SQL_sequence HTTP/1.1" 200 7300
+http://127.0.0.1:4567/Hive -> /Hive_SQL_sequence
+localhost - - [22/Jul/2016:11:07:10 CST] "GET /Hive HTTP/1.1" 200 6252
+http://127.0.0.1:4567/Hive_SQL_sequence -> /Hive
+localhost - - [22/Jul/2016:11:08:10 CST] "GET /Linux HTTP/1.1" 200 6135
+http://127.0.0.1:4567/Hive -> /Linux
+localhost - - [22/Jul/2016:11:08:14 CST] "GET /LinuxTmp HTTP/1.1" 200 7162
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [22/Jul/2016:11:08:18 CST] "GET /LinuxAbTest HTTP/1.1" 200 8032
+http://127.0.0.1:4567/LinuxTmp -> /LinuxAbTest
+localhost - - [22/Jul/2016:11:08:35 CST] "GET /edit/LinuxTmp HTTP/1.1" 200 8120
+http://127.0.0.1:4567/LinuxTmp -> /edit/LinuxTmp
+localhost - - [22/Jul/2016:11:08:35 CST] "GET /javascript/editor/langs/markdown.js?_=1469156915711 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxTmp -> /javascript/editor/langs/markdown.js?_=1469156915711
+localhost - - [22/Jul/2016:11:15:28 CST] "POST /edit/LinuxTmp HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxTmp -> /edit/LinuxTmp
+localhost - - [22/Jul/2016:11:15:28 CST] "GET /LinuxTmp HTTP/1.1" 200 8030
+http://127.0.0.1:4567/edit/LinuxTmp -> /LinuxTmp
+localhost - - [22/Jul/2016:11:15:36 CST] "GET /Linux HTTP/1.1" 200 6135
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [22/Jul/2016:11:21:30 CST] "GET /LinuxTmp HTTP/1.1" 200 8030
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [22/Jul/2016:11:21:40 CST] "GET /edit/Linux HTTP/1.1" 200 7472
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [22/Jul/2016:11:21:40 CST] "GET /javascript/editor/langs/markdown.js?_=1469157700813 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469157700813
+localhost - - [22/Jul/2016:11:22:26 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [22/Jul/2016:11:22:26 CST] "GET /Linux HTTP/1.1" 200 6215
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [22/Jul/2016:11:22:33 CST] "GET /LinuxSSH HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [22/Jul/2016:11:22:33 CST] "GET /create/LinuxSSH HTTP/1.1" 200 6612
+http://127.0.0.1:4567/Linux -> /create/LinuxSSH
+localhost - - [22/Jul/2016:11:22:33 CST] "GET /javascript/editor/langs/markdown.js?_=1469157753284 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/LinuxSSH -> /javascript/editor/langs/markdown.js?_=1469157753284
+localhost - - [22/Jul/2016:14:59:13 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/LinuxSSH -> /create
+localhost - - [22/Jul/2016:14:59:13 CST] "GET /LinuxSSH HTTP/1.1" 200 5926
+http://127.0.0.1:4567/create/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:10:27:46 CST] "GET /edit/LinuxSSH HTTP/1.1" 200 7411
+http://127.0.0.1:4567/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:10:27:46 CST] "GET /javascript/editor/langs/markdown.js?_=1469240866629 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxSSH -> /javascript/editor/langs/markdown.js?_=1469240866629
+localhost - - [23/Jul/2016:10:28:10 CST] "POST /edit/LinuxSSH HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:10:28:10 CST] "GET /LinuxSSH HTTP/1.1" 200 5948
+http://127.0.0.1:4567/edit/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:10:28:18 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/LinuxSSH -> /Home
+localhost - - [23/Jul/2016:10:28:19 CST] "GET /edit/Home HTTP/1.1" 200 8386
+http://127.0.0.1:4567/Home -> /edit/Home
+localhost - - [23/Jul/2016:10:28:20 CST] "GET /javascript/editor/langs/markdown.js?_=1469240900062 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Home -> /javascript/editor/langs/markdown.js?_=1469240900062
+localhost - - [23/Jul/2016:10:28:32 CST] "POST /edit/Home HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Home -> /edit/Home
+localhost - - [23/Jul/2016:10:28:32 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/edit/Home -> /Home
+localhost - - [23/Jul/2016:10:28:44 CST] "GET /Linux HTTP/1.1" 200 6215
+http://127.0.0.1:4567/Home -> /Linux
+localhost - - [23/Jul/2016:10:28:47 CST] "GET /LinuxSSH HTTP/1.1" 200 5948
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [23/Jul/2016:10:28:51 CST] "GET /edit/LinuxSSH HTTP/1.1" 200 7417
+http://127.0.0.1:4567/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:10:28:51 CST] "GET /javascript/editor/langs/markdown.js?_=1469240931355 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxSSH -> /javascript/editor/langs/markdown.js?_=1469240931355
+localhost - - [23/Jul/2016:10:30:00 CST] "POST /edit/LinuxSSH HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:10:30:01 CST] "GET /LinuxSSH HTTP/1.1" 200 6044
+http://127.0.0.1:4567/edit/LinuxSSH -> /LinuxSSH
