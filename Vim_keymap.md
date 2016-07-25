@@ -1,5 +1,36 @@
+***
+
+* 末行模式
+```
 :set nu 打开编号
 :nohl 取消高亮
+:syntax on 打开语法着色
+:syntax off 关闭语法着色
+:!ls -l 执行shell命令
+vim -o f1.txt f2.txt 垂直切换窗口
+vim -O f1.txt f2.txt 水平切换窗口
+:%s/src/dst/g 将全文的src替换成dst
+:%start,end/src/dst/g 将start到end的src替换成dst
+```
+* 编辑模式
+
+```
+u 撤销
+
+```
+
+* 快捷键
+
+```
+ctrl + r 还原上一次撤销操作
+ctrl + f：向下翻一屏
+ctrl + b：向上翻一屏
+ctrl + d：向下翻半屏
+ctrl + u ： 想上翻半屏
+
+```
+
+
 
 使用下面命令在指定的行首添加注释：
   :起始行号,结束行号s/^/注释符/g
@@ -48,7 +79,6 @@ y3B：从当前光标位置（不包括光标位置）反向复制3个单词
 
 
 * u：撤销；Ctrl + r：撤销上一步撤销
-
 
 
 
