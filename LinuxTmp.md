@@ -53,6 +53,23 @@
     * 内容为：datasys(密码)
     * 命令： sudo rsync -avz --password-file=/etc/rsyncd.secrets /data1/huayang/top_tag/data/origin datasys@10.77.136.83::input_hotmblog -r （-r表示同步目录）
 
+* 查看系统消息
 
+```
+* 查看操作系统
+     * head -n 1 /etc/issue
+
+* 查看多少位
+     * uname -i  x86_64:64  否则为32
+
+* 查看物理CPU个数
+     * cat /proc/cpuinfo | grep "physical id" | sort | uniq | wc -l
+
+* 查看逻辑CPU个数
+     * cat /proc/cpuinfo | grep "processor" | wc -l
+
+* 查看CPU核数
+     * cat /proc/cpuinfo | grep "cores" | uniq 
+```
 
 ***
