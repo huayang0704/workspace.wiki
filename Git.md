@@ -1,6 +1,9 @@
 ***
 * [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
+* 将项目推送到远程仓库
+  * 
+
 * fatal: Authentication failed for 'http://huayang:Huay0704@git.intra.weibo.com/datastrategy/weistreamng.git/'
 
 * 用户名和密码不对，修改用户名和密码
