@@ -58,6 +58,8 @@
 ```
 * 查看操作系统
      * head -n 1 /etc/issue
+     * cat /proc/version
+
 
 * 查看多少位
      * uname -i  x86_64:64  否则为32
