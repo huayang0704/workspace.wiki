@@ -1,6 +1,7 @@
  maven
 target/
 
+*.out
 # eclipse ignore
 .settings/
 .project
