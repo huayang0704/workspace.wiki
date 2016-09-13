@@ -1188,3 +1188,1176 @@ localhost - - [23/Jul/2016:10:30:00 CST] "POST /edit/LinuxSSH HTTP/1.1" 303 0
 http://127.0.0.1:4567/edit/LinuxSSH -> /edit/LinuxSSH
 localhost - - [23/Jul/2016:10:30:01 CST] "GET /LinuxSSH HTTP/1.1" 200 6044
 http://127.0.0.1:4567/edit/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /LinuxSSH HTTP/1.1" 200 6044
+http://127.0.0.1:4567/edit/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /css/editor.css HTTP/1.1" 304 0
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /css/print.css HTTP/1.1" 304 0
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /css/dialog.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/print.css
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [23/Jul/2016:10:40:12 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [23/Jul/2016:11:02:15 CST] "GET /edit/LinuxSSH HTTP/1.1" 200 7499
+http://127.0.0.1:4567/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:11:02:15 CST] "GET /javascript/editor/langs/markdown.js?_=1469242935466 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxSSH -> /javascript/editor/langs/markdown.js?_=1469242935466
+localhost - - [23/Jul/2016:11:03:53 CST] "POST /preview HTTP/1.1" 200 5637
+http://127.0.0.1:4567/edit/LinuxSSH -> /preview
+localhost - - [23/Jul/2016:11:07:05 CST] "POST /preview HTTP/1.1" 200 6379
+http://127.0.0.1:4567/edit/LinuxSSH -> /preview
+localhost - - [23/Jul/2016:11:07:22 CST] "POST /preview HTTP/1.1" 200 6414
+http://127.0.0.1:4567/edit/LinuxSSH -> /preview
+localhost - - [23/Jul/2016:11:07:35 CST] "POST /edit/LinuxSSH HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxSSH -> /edit/LinuxSSH
+localhost - - [23/Jul/2016:11:07:35 CST] "GET /LinuxSSH HTTP/1.1" 200 6817
+http://127.0.0.1:4567/edit/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:13:51:21 CST] "GET /Linux HTTP/1.1" 200 6215
+http://127.0.0.1:4567/LinuxSSH -> /Linux
+localhost - - [23/Jul/2016:13:51:26 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 304 0
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [23/Jul/2016:13:51:29 CST] "GET /LinuxSSH HTTP/1.1" 200 6817
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [23/Jul/2016:13:51:38 CST] "GET /LinuxSSH HTTP/1.1" 200 6817
+http://127.0.0.1:4567/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:13:51:41 CST] "GET /LinuxSSH HTTP/1.1" 200 6817
+http://127.0.0.1:4567/LinuxSSH -> /LinuxSSH
+localhost - - [23/Jul/2016:13:53:30 CST] "GET /Linux HTTP/1.1" 200 6215
+http://127.0.0.1:4567/LinuxSSH -> /Linux
+localhost - - [23/Jul/2016:13:53:36 CST] "GET /edit/Linux HTTP/1.1" 200 7507
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [23/Jul/2016:13:53:36 CST] "GET /javascript/editor/langs/markdown.js?_=1469253216529 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469253216529
+localhost - - [23/Jul/2016:13:54:34 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [23/Jul/2016:13:54:34 CST] "GET /Linux HTTP/1.1" 200 6276
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [23/Jul/2016:13:54:41 CST] "GET /LinuxCompress HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [23/Jul/2016:13:54:41 CST] "GET /create/LinuxCompress HTTP/1.1" 200 6627
+http://127.0.0.1:4567/Linux -> /create/LinuxCompress
+localhost - - [23/Jul/2016:13:54:41 CST] "GET /javascript/editor/langs/markdown.js?_=1469253281721 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/LinuxCompress -> /javascript/editor/langs/markdown.js?_=1469253281721
+localhost - - [23/Jul/2016:14:04:28 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/LinuxCompress -> /create
+localhost - - [23/Jul/2016:14:04:28 CST] "GET /LinuxCompress HTTP/1.1" 200 6010
+http://127.0.0.1:4567/create/LinuxCompress -> /LinuxCompress
+localhost - - [23/Jul/2016:14:04:35 CST] "GET /Linux HTTP/1.1" 200 6276
+http://127.0.0.1:4567/LinuxCompress -> /Linux
+localhost - - [23/Jul/2016:14:04:37 CST] "GET /LinuxCompress HTTP/1.1" 200 6010
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [23/Jul/2016:18:25:16 CST] "GET /edit/LinuxCompress HTTP/1.1" 200 7503
+http://127.0.0.1:4567/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:25:16 CST] "GET /javascript/editor/langs/markdown.js?_=1469269516504 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxCompress -> /javascript/editor/langs/markdown.js?_=1469269516504
+localhost - - [23/Jul/2016:18:25:21 CST] "POST /edit/LinuxCompress HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:25:22 CST] "GET /LinuxCompress HTTP/1.1" 200 6011
+http://127.0.0.1:4567/edit/LinuxCompress -> /LinuxCompress
+localhost - - [23/Jul/2016:18:49:11 CST] "GET /edit/LinuxCompress HTTP/1.1" 200 7504
+http://127.0.0.1:4567/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:49:12 CST] "GET /javascript/editor/langs/markdown.js?_=1469270952140 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxCompress -> /javascript/editor/langs/markdown.js?_=1469270952140
+localhost - - [23/Jul/2016:18:54:39 CST] "POST /edit/LinuxCompress HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:54:39 CST] "GET /LinuxCompress HTTP/1.1" 200 8073
+http://127.0.0.1:4567/edit/LinuxCompress -> /LinuxCompress
+localhost - - [23/Jul/2016:18:54:50 CST] "GET /edit/LinuxCompress HTTP/1.1" 200 8798
+http://127.0.0.1:4567/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:54:50 CST] "GET /javascript/editor/langs/markdown.js?_=1469271290616 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxCompress -> /javascript/editor/langs/markdown.js?_=1469271290616
+localhost - - [23/Jul/2016:18:55:02 CST] "POST /edit/LinuxCompress HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxCompress -> /edit/LinuxCompress
+localhost - - [23/Jul/2016:18:55:02 CST] "GET /LinuxCompress HTTP/1.1" 200 8056
+http://127.0.0.1:4567/edit/LinuxCompress -> /LinuxCompress
+localhost - - [25/Jul/2016:11:58:15 CST] "GET /Linux HTTP/1.1" 200 6276
+http://127.0.0.1:4567/LinuxCompress -> /Linux
+localhost - - [25/Jul/2016:11:58:21 CST] "GET /edit/Linux HTTP/1.1" 200 7546
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:11:58:21 CST] "GET /javascript/editor/langs/markdown.js?_=1469419101829 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469419101829
+localhost - - [25/Jul/2016:11:58:48 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:11:58:48 CST] "GET /Linux HTTP/1.1" 200 6318
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [25/Jul/2016:11:58:53 CST] "GET /LinuxSed HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /LinuxSed
+localhost - - [25/Jul/2016:11:58:53 CST] "GET /create/LinuxSed HTTP/1.1" 200 6612
+http://127.0.0.1:4567/Linux -> /create/LinuxSed
+localhost - - [25/Jul/2016:11:58:53 CST] "GET /javascript/editor/langs/markdown.js?_=1469419133713 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/LinuxSed -> /javascript/editor/langs/markdown.js?_=1469419133713
+localhost - - [25/Jul/2016:12:09:28 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/LinuxSed -> /create
+localhost - - [25/Jul/2016:12:09:29 CST] "GET /LinuxSed HTTP/1.1" 200 6626
+http://127.0.0.1:4567/create/LinuxSed -> /LinuxSed
+localhost - - [25/Jul/2016:12:10:01 CST] "GET /Linux HTTP/1.1" 200 6318
+http://127.0.0.1:4567/LinuxSed -> /Linux
+localhost - - [25/Jul/2016:12:10:04 CST] "GET /LinuxSed HTTP/1.1" 200 6626
+http://127.0.0.1:4567/Linux -> /LinuxSed
+localhost - - [25/Jul/2016:12:10:10 CST] "GET /edit/LinuxSed HTTP/1.1" 200 8066
+http://127.0.0.1:4567/LinuxSed -> /edit/LinuxSed
+localhost - - [25/Jul/2016:12:10:10 CST] "GET /javascript/editor/langs/markdown.js?_=1469419810880 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxSed -> /javascript/editor/langs/markdown.js?_=1469419810880
+localhost - - [25/Jul/2016:12:10:14 CST] "POST /edit/LinuxSed HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxSed -> /edit/LinuxSed
+localhost - - [25/Jul/2016:12:10:14 CST] "GET /LinuxSed HTTP/1.1" 200 6626
+http://127.0.0.1:4567/edit/LinuxSed -> /LinuxSed
+localhost - - [25/Jul/2016:12:10:18 CST] "GET /Linux HTTP/1.1" 200 6318
+http://127.0.0.1:4567/LinuxSed -> /Linux
+localhost - - [25/Jul/2016:12:10:21 CST] "GET /edit/Linux HTTP/1.1" 200 7566
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:10:21 CST] "GET /javascript/editor/langs/markdown.js?_=1469419821597 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469419821597
+localhost - - [25/Jul/2016:12:11:09 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:11:09 CST] "GET /Linux HTTP/1.1" 200 6369
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [25/Jul/2016:12:11:11 CST] "GET /edit/Linux HTTP/1.1" 200 7595
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:11:11 CST] "GET /javascript/editor/langs/markdown.js?_=1469419871575 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469419871575
+localhost - - [25/Jul/2016:12:11:13 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:11:13 CST] "GET /Linux HTTP/1.1" 200 6369
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [25/Jul/2016:12:11:16 CST] "GET /LinuxDirectory HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /LinuxDirectory
+localhost - - [25/Jul/2016:12:11:16 CST] "GET /create/LinuxDirectory HTTP/1.1" 200 6630
+http://127.0.0.1:4567/Linux -> /create/LinuxDirectory
+localhost - - [25/Jul/2016:12:11:16 CST] "GET /javascript/editor/langs/markdown.js?_=1469419876800 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/LinuxDirectory -> /javascript/editor/langs/markdown.js?_=1469419876800
+localhost - - [25/Jul/2016:12:18:35 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/LinuxDirectory -> /create
+localhost - - [25/Jul/2016:12:18:35 CST] "GET /LinuxDirectory HTTP/1.1" 200 8388
+http://127.0.0.1:4567/create/LinuxDirectory -> /LinuxDirectory
+localhost - - [25/Jul/2016:12:25:04 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/LinuxDirectory -> /Home
+localhost - - [25/Jul/2016:12:28:26 CST] "GET /Linux HTTP/1.1" 200 6369
+http://127.0.0.1:4567/Home -> /Linux
+localhost - - [25/Jul/2016:12:28:32 CST] "GET /edit/Linux HTTP/1.1" 200 7595
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:28:32 CST] "GET /javascript/editor/langs/markdown.js?_=1469420912903 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1469420912903
+localhost - - [25/Jul/2016:12:29:17 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [25/Jul/2016:12:29:17 CST] "GET /Linux HTTP/1.1" 200 6421
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [25/Jul/2016:12:29:23 CST] "GET /LinuxPermission HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /LinuxPermission
+localhost - - [25/Jul/2016:12:29:23 CST] "GET /create/LinuxPermission HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Linux -> /create/LinuxPermission
+localhost - - [25/Jul/2016:12:29:23 CST] "GET /javascript/editor/langs/markdown.js?_=1469420963201 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/LinuxPermission -> /javascript/editor/langs/markdown.js?_=1469420963201
+localhost - - [25/Jul/2016:12:34:55 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/LinuxPermission -> /create
+localhost - - [25/Jul/2016:12:34:55 CST] "GET /LinuxPermission HTTP/1.1" 200 6486
+http://127.0.0.1:4567/create/LinuxPermission -> /LinuxPermission
+localhost - - [25/Jul/2016:17:17:54 CST] "GET /Linux HTTP/1.1" 200 6421
+http://127.0.0.1:4567/LinuxPermission -> /Linux
+localhost - - [25/Jul/2016:17:21:14 CST] "GET /LinuxPermission HTTP/1.1" 200 6486
+http://127.0.0.1:4567/Linux -> /LinuxPermission
+localhost - - [25/Jul/2016:17:21:16 CST] "GET /edit/LinuxPermission HTTP/1.1" 200 7703
+http://127.0.0.1:4567/LinuxPermission -> /edit/LinuxPermission
+localhost - - [25/Jul/2016:17:21:16 CST] "GET /javascript/editor/langs/markdown.js?_=1469438476768 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxPermission -> /javascript/editor/langs/markdown.js?_=1469438476768
+localhost - - [25/Jul/2016:17:23:29 CST] "POST /edit/LinuxPermission HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxPermission -> /edit/LinuxPermission
+localhost - - [25/Jul/2016:17:23:29 CST] "GET /LinuxPermission HTTP/1.1" 200 6806
+http://127.0.0.1:4567/edit/LinuxPermission -> /LinuxPermission
+localhost - - [25/Jul/2016:17:36:43 CST] "GET /Linux HTTP/1.1" 200 6421
+http://127.0.0.1:4567/LinuxPermission -> /Linux
+localhost - - [25/Jul/2016:17:36:46 CST] "GET /LinuxTmp HTTP/1.1" 200 8030
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [25/Jul/2016:17:37:32 CST] "GET /Linux HTTP/1.1" 200 6421
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [25/Jul/2016:17:37:38 CST] "GET /LinuxTmp HTTP/1.1" 200 8030
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [25/Jul/2016:17:37:43 CST] "GET /edit/LinuxTmp HTTP/1.1" 200 8721
+http://127.0.0.1:4567/LinuxTmp -> /edit/LinuxTmp
+localhost - - [25/Jul/2016:17:37:43 CST] "GET /javascript/editor/langs/markdown.js?_=1469439463670 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxTmp -> /javascript/editor/langs/markdown.js?_=1469439463670
+localhost - - [25/Jul/2016:17:38:11 CST] "POST /edit/LinuxTmp HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxTmp -> /edit/LinuxTmp
+localhost - - [25/Jul/2016:17:38:11 CST] "GET /LinuxTmp HTTP/1.1" 200 8449
+http://127.0.0.1:4567/edit/LinuxTmp -> /LinuxTmp
+localhost - - [25/Jul/2016:17:43:17 CST] "GET /Vim_keymap HTTP/1.1" 200 8245
+http://127.0.0.1:4567/LinuxTmp -> /Vim_keymap
+localhost - - [25/Jul/2016:17:43:24 CST] "GET /edit/Vim_keymap HTTP/1.1" 200 9622
+http://127.0.0.1:4567/Vim_keymap -> /edit/Vim_keymap
+localhost - - [25/Jul/2016:17:43:24 CST] "GET /javascript/editor/langs/markdown.js?_=1469439804893 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Vim_keymap -> /javascript/editor/langs/markdown.js?_=1469439804893
+localhost - - [25/Jul/2016:18:07:41 CST] "POST /edit/Vim_keymap HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Vim_keymap -> /edit/Vim_keymap
+localhost - - [25/Jul/2016:18:07:41 CST] "GET /Vim_keymap HTTP/1.1" 200 8889
+http://127.0.0.1:4567/edit/Vim_keymap -> /Vim_keymap
+localhost - - [25/Jul/2016:18:07:47 CST] "GET /edit/Vim_keymap HTTP/1.1" 200 10119
+http://127.0.0.1:4567/Vim_keymap -> /edit/Vim_keymap
+localhost - - [25/Jul/2016:18:07:47 CST] "GET /javascript/editor/langs/markdown.js?_=1469441267895 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Vim_keymap -> /javascript/editor/langs/markdown.js?_=1469441267895
+localhost - - [25/Jul/2016:18:07:53 CST] "POST /edit/Vim_keymap HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Vim_keymap -> /edit/Vim_keymap
+localhost - - [25/Jul/2016:18:07:53 CST] "GET /Vim_keymap HTTP/1.1" 200 8889
+http://127.0.0.1:4567/edit/Vim_keymap -> /Vim_keymap
+localhost - - [26/Jul/2016:11:20:39 CST] "GET /Linux HTTP/1.1" 200 6421
+- -> /Linux
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/apple-touch-icon-precomposed.png
+- -> /create/favicon.ico
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /Linux HTTP/1.1" 200 6421
+- -> /Linux
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [26/Jul/2016:11:20:40 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [26/Jul/2016:11:20:41 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [28/Jul/2016:23:25:25 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/Vim_keymap -> /Home
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /favicon.ico HTTP/1.1" 302 0
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+http://127.0.0.1:4567/Home -> /favicon.ico
+- -> /apple-touch-icon-precomposed.png
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Home -> /create/favicon.ico
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [28/Jul/2016:23:25:28 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /Mac HTTP/1.1" 200 6328
+http://127.0.0.1:4567/Home -> /Mac
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /css/print.css HTTP/1.1" 304 0
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /css/dialog.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /css/editor.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [29/Jul/2016:10:50:38 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [29/Jul/2016:10:50:39 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 304 0
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [29/Jul/2016:15:05:51 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Mac -> /Git
+localhost - - [29/Jul/2016:15:20:37 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Git -> /Git
+localhost - - [29/Jul/2016:15:20:41 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Git -> /Git
+localhost - - [29/Jul/2016:15:20:42 CST] "GET /read HTTP/1.1" 200 5992
+http://127.0.0.1:4567/Git -> /read
+localhost - - [29/Jul/2016:15:20:47 CST] "GET /edit/read HTTP/1.1" 200 7480
+http://127.0.0.1:4567/read -> /edit/read
+localhost - - [29/Jul/2016:15:20:47 CST] "GET /javascript/editor/langs/markdown.js?_=1469776847116 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/read -> /javascript/editor/langs/markdown.js?_=1469776847116
+localhost - - [29/Jul/2016:15:21:07 CST] "POST /edit/read HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/read -> /edit/read
+localhost - - [29/Jul/2016:15:21:07 CST] "GET /read HTTP/1.1" 200 6092
+http://127.0.0.1:4567/edit/read -> /read
+localhost - - [02/Aug/2016:11:00:53 CST] "GET /Linux HTTP/1.1" 200 6421
+- -> /Linux
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /favicon.ico HTTP/1.1" 302 0
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /favicon.ico
+- -> /apple-touch-icon-precomposed.png
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/favicon.ico
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /Linux HTTP/1.1" 200 6421
+- -> /Linux
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [02/Aug/2016:11:00:54 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [02/Aug/2016:11:00:55 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [02/Aug/2016:11:00:55 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [02/Aug/2016:11:12:21 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /Home HTTP/1.1" 200 6776
+- -> /Home
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [02/Aug/2016:11:12:21 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [04/Aug/2016:11:12:53 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/read -> /Git
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Git -> /favicon.ico
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Git -> /create/favicon.ico
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [04/Aug/2016:11:12:54 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [04/Aug/2016:11:13:20 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git -> /Git_command
+== Sinatra has ended his set (crowd applauds)
+[2016-08-07 22:59:20] INFO  going to shutdown ...
+[2016-08-07 22:59:20] INFO  WEBrick::HTTPServer#start done.
+[2016-08-09 15:10:45] INFO  WEBrick 1.3.1
+[2016-08-09 15:10:45] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-08-09 15:10:45] INFO  WEBrick::HTTPServer#start: pid=610 port=4567
+localhost - - [09/Aug/2016:15:10:48 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [09/Aug/2016:15:10:48 CST] "GET /Home HTTP/1.1" 200 6776
+- -> /Home
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /css/template.css HTTP/1.1" 200 12977
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+http://127.0.0.1:4567/Home -> /css/gollum.css
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+localhost - - [09/Aug/2016:15:10:49 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [09/Aug/2016:15:10:52 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [09/Aug/2016:15:10:52 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [09/Aug/2016:15:10:52 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [09/Aug/2016:15:10:52 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [09/Aug/2016:15:24:12 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Home -> /Git
+localhost - - [09/Aug/2016:15:24:26 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git -> /Git_command
+localhost - - [09/Aug/2016:15:24:32 CST] "GET /Git_develop HTTP/1.1" 200 8648
+http://127.0.0.1:4567/Git_command -> /Git_develop
+localhost - - [09/Aug/2016:15:24:40 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git_develop -> /Git_command
+localhost - - [09/Aug/2016:15:24:54 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Git_command -> /Git
+localhost - - [10/Aug/2016:17:54:54 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Git -> /Git
+localhost - - [10/Aug/2016:17:55:02 CST] "GET /Maven HTTP/1.1" 200 5749
+http://127.0.0.1:4567/Git -> /Maven
+localhost - - [10/Aug/2016:17:55:08 CST] "GET /fileview HTTP/1.1" 200 3615
+http://127.0.0.1:4567/Maven -> /fileview
+localhost - - [10/Aug/2016:17:55:08 CST] "GET /css/_styles.css HTTP/1.1" 200 2802
+http://127.0.0.1:4567/fileview -> /css/_styles.css
+localhost - - [10/Aug/2016:17:55:08 CST] "GET /images/fileview/document.png HTTP/1.1" 200 177
+http://127.0.0.1:4567/fileview -> /images/fileview/document.png
+localhost - - [10/Aug/2016:17:55:16 CST] "GET /Maven HTTP/1.1" 200 5749
+http://127.0.0.1:4567/fileview -> /Maven
+localhost - - [10/Aug/2016:17:55:18 CST] "GET /edit/Maven HTTP/1.1" 200 7304
+http://127.0.0.1:4567/Maven -> /edit/Maven
+localhost - - [10/Aug/2016:17:55:18 CST] "GET /javascript/editor/langs/markdown.js?_=1470822918738 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Maven -> /javascript/editor/langs/markdown.js?_=1470822918738
+== Sinatra has ended his set (crowd applauds)
+[2016-08-11 11:40:30] INFO  going to shutdown ...
+[2016-08-11 11:40:30] INFO  WEBrick::HTTPServer#start done.
+[2016-08-11 11:45:25] INFO  WEBrick 1.3.1
+[2016-08-11 11:45:25] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-08-11 11:45:25] INFO  WEBrick::HTTPServer#start: pid=465 port=4567
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /edit/Maven HTTP/1.1" 200 7304
+- -> /edit/Maven
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/edit/Maven -> /css/gollum.css
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/edit/Maven -> /css/dialog.css
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/edit/Maven -> /javascript/gollum.dialog.js
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/edit/Maven -> /css/editor.css
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/edit/Maven -> /css/print.css
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/edit/Maven -> /javascript/gollum.placeholder.js
+localhost - - [11/Aug/2016:11:45:32 CST] "GET /javascript/editor/langs/markdown.js?_=1470887132816 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Maven -> /javascript/editor/langs/markdown.js?_=1470887132816
+localhost - - [11/Aug/2016:11:45:38 CST] "POST /edit/Maven HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Maven -> /edit/Maven
+localhost - - [11/Aug/2016:11:45:38 CST] "GET /Maven HTTP/1.1" 200 5749
+http://127.0.0.1:4567/edit/Maven -> /Maven
+localhost - - [11/Aug/2016:17:51:18 CST] "GET /Home HTTP/1.1" 200 6776
+http://127.0.0.1:4567/Maven -> /Home
+localhost - - [12/Aug/2016:11:33:47 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [12/Aug/2016:11:33:47 CST] "GET /Home HTTP/1.1" 200 6776
+- -> /Home
+localhost - - [12/Aug/2016:11:33:47 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [12/Aug/2016:11:33:47 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [12/Aug/2016:11:33:47 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [12/Aug/2016:15:54:57 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [12/Aug/2016:15:54:57 CST] "GET /Home HTTP/1.1" 200 6776
+- -> /Home
+localhost - - [12/Aug/2016:15:54:58 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [12/Aug/2016:15:54:58 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [12/Aug/2016:15:54:58 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [12/Aug/2016:21:52:59 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [12/Aug/2016:21:52:59 CST] "GET /Home HTTP/1.1" 200 6776
+- -> /Home
+localhost - - [13/Aug/2016:08:00:50 CST] "GET /Git HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Home -> /Git
+localhost - - [13/Aug/2016:08:00:59 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git -> /Git_command
+localhost - - [13/Aug/2016:08:01:03 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git_command -> /Git_command
+localhost - - [13/Aug/2016:08:01:07 CST] "GET /Git_command HTTP/1.1" 200 18470
+http://127.0.0.1:4567/Git_command -> /Git_command
+localhost - - [13/Aug/2016:08:01:10 CST] "GET /fileview HTTP/1.1" 200 3615
+http://127.0.0.1:4567/Git_command -> /fileview
+localhost - - [13/Aug/2016:08:01:10 CST] "GET /css/_styles.css HTTP/1.1" 200 2802
+http://127.0.0.1:4567/fileview -> /css/_styles.css
+localhost - - [13/Aug/2016:08:01:10 CST] "GET /images/fileview/document.png HTTP/1.1" 200 177
+http://127.0.0.1:4567/fileview -> /images/fileview/document.png
+localhost - - [13/Aug/2016:08:01:12 CST] "GET /Maven HTTP/1.1" 200 5749
+http://127.0.0.1:4567/fileview -> /Maven
+localhost - - [13/Aug/2016:08:01:14 CST] "GET /edit/Maven HTTP/1.1" 200 7304
+http://127.0.0.1:4567/Maven -> /edit/Maven
+localhost - - [13/Aug/2016:08:01:14 CST] "GET /javascript/editor/langs/markdown.js?_=1471046474995 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Maven -> /javascript/editor/langs/markdown.js?_=1471046474995
+localhost - - [13/Aug/2016:08:02:11 CST] "POST /edit/Maven HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Maven -> /edit/Maven
+localhost - - [13/Aug/2016:08:02:11 CST] "GET /Maven HTTP/1.1" 200 5971
+http://127.0.0.1:4567/edit/Maven -> /Maven
+localhost - - [13/Aug/2016:08:02:16 CST] "GET /edit/Maven HTTP/1.1" 200 7470
+http://127.0.0.1:4567/Maven -> /edit/Maven
+localhost - - [13/Aug/2016:08:02:16 CST] "GET /javascript/editor/langs/markdown.js?_=1471046536126 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Maven -> /javascript/editor/langs/markdown.js?_=1471046536126
+localhost - - [13/Aug/2016:08:02:26 CST] "POST /edit/Maven HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Maven -> /edit/Maven
+localhost - - [13/Aug/2016:08:02:26 CST] "GET /Maven HTTP/1.1" 200 5976
+http://127.0.0.1:4567/edit/Maven -> /Maven
+localhost - - [13/Aug/2016:08:02:29 CST] "GET /Git HTTP/1.1" 200 6673
+http://127.0.0.1:4567/Maven -> /Git
+localhost - - [13/Aug/2016:08:02:32 CST] "GET /edit/Git HTTP/1.1" 200 8057
+http://127.0.0.1:4567/Git -> /edit/Git
+localhost - - [13/Aug/2016:08:02:32 CST] "GET /javascript/editor/langs/markdown.js?_=1471046552605 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Git -> /javascript/editor/langs/markdown.js?_=1471046552605
+localhost - - [15/Aug/2016:11:09:50 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [15/Aug/2016:11:09:51 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [15/Aug/2016:11:09:52 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:09:52 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:09:52 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [15/Aug/2016:11:09:52 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [15/Aug/2016:11:49:06 CST] "POST /edit/Git HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Git -> /edit/Git
+localhost - - [15/Aug/2016:11:49:06 CST] "GET /Git HTTP/1.1" 200 6753
+http://127.0.0.1:4567/edit/Git -> /Git
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Git -> /favicon.ico
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Git -> /create/favicon.ico
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [15/Aug/2016:11:49:07 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [15/Aug/2016:20:53:43 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [15/Aug/2016:20:53:43 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [15/Aug/2016:20:53:43 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [15/Aug/2016:20:53:43 CST] "GET /css/template.css HTTP/1.1" 200 12977
+localhost - - [15/Aug/2016:20:53:43 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /css/template.css
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [15/Aug/2016:20:53:43 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [15/Aug/2016:20:54:49 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [15/Aug/2016:20:54:49 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /Mac HTTP/1.1" 200 6333
+http://127.0.0.1:4567/Git -> /Mac
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [17/Aug/2016:10:12:54 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [17/Aug/2016:10:13:10 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/Mac -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [17/Aug/2016:10:17:15 CST] "GET /Linux HTTP/1.1" 200 6426
+http://127.0.0.1:4567/Mac -> /Linux
+localhost - - [17/Aug/2016:10:17:17 CST] "GET /LinuxCompress HTTP/1.1" 200 8061
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [17/Aug/2016:10:33:38 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 200 94840
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [17/Aug/2016:10:33:38 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /Mac HTTP/1.1" 200 6333
+http://127.0.0.1:4567/Home -> /Mac
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+localhost - - [17/Aug/2016:10:33:42 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [17/Aug/2016:10:33:51 CST] "GET /edit/Mac HTTP/1.1" 200 7689
+http://127.0.0.1:4567/Mac -> /edit/Mac
+localhost - - [17/Aug/2016:10:33:51 CST] "GET /javascript/editor/langs/markdown.js?_=1471401231159 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Mac -> /javascript/editor/langs/markdown.js?_=1471401231159
+localhost - - [17/Aug/2016:10:34:46 CST] "POST /edit/Mac HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Mac -> /edit/Mac
+localhost - - [17/Aug/2016:10:34:47 CST] "GET /Mac HTTP/1.1" 200 6604
+http://127.0.0.1:4567/edit/Mac -> /Mac
+localhost - - [17/Aug/2016:10:53:58 CST] "GET /Mac HTTP/1.1" 200 6604
+http://127.0.0.1:4567/Mac -> /Mac
+localhost - - [17/Aug/2016:10:54:09 CST] "GET /fileview HTTP/1.1" 200 3615
+http://127.0.0.1:4567/Mac -> /fileview
+localhost - - [17/Aug/2016:10:54:09 CST] "GET /css/_styles.css HTTP/1.1" 200 2802
+http://127.0.0.1:4567/fileview -> /css/_styles.css
+localhost - - [17/Aug/2016:10:54:09 CST] "GET /images/fileview/document.png HTTP/1.1" 200 177
+http://127.0.0.1:4567/fileview -> /images/fileview/document.png
+localhost - - [17/Aug/2016:10:54:16 CST] "GET /Mac HTTP/1.1" 200 6604
+http://127.0.0.1:4567/fileview -> /Mac
+localhost - - [17/Aug/2016:18:20:01 CST] "GET /Git HTTP/1.1" 200 6753
+http://127.0.0.1:4567/Mac -> /Git
+localhost - - [17/Aug/2016:18:20:21 CST] "GET /Git_command HTTP/1.1" 200 18475
+http://127.0.0.1:4567/Git -> /Git_command
+localhost - - [17/Aug/2016:18:20:31 CST] "GET /Git_develop HTTP/1.1" 200 8653
+http://127.0.0.1:4567/Git_command -> /Git_develop
+localhost - - [18/Aug/2016:14:37:05 CST] "GET /Git_develop HTTP/1.1" 200 8653
+http://127.0.0.1:4567/Git_command -> /Git_develop
+localhost - - [18/Aug/2016:14:37:06 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Git_develop -> /css/dialog.css
+localhost - - [18/Aug/2016:14:37:06 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Git_develop -> /javascript/mousetrap.min.js
+localhost - - [18/Aug/2016:14:37:06 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Git_develop -> /javascript/editor/gollum.editor.js
+localhost - - [18/Aug/2016:14:37:06 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Git_develop -> /javascript/gollum.placeholder.js
+localhost - - [18/Aug/2016:14:37:06 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Git_develop -> /css/editor.css
+localhost - - [18/Aug/2016:15:19:54 CST] "GET /Linux HTTP/1.1" 200 6426
+http://127.0.0.1:4567/Git_develop -> /Linux
+localhost - - [18/Aug/2016:15:19:56 CST] "GET /LinuxSSH HTTP/1.1" 200 6822
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [18/Aug/2016:15:20:03 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [19/Aug/2016:15:05:15 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [19/Aug/2016:15:05:16 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /Linux HTTP/1.1" 200 6426
+http://127.0.0.1:4567/Linux -> /Linux
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git_develop -> /css/gollum.css
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git_develop -> /javascript/gollum.dialog.js
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /css/print.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Git_develop -> /css/print.css
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /favicon.ico
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Linux -> /create/favicon.ico
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [22/Aug/2016:09:38:52 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [22/Aug/2016:09:39:04 CST] "GET /edit/Linux HTTP/1.1" 200 7630
+http://127.0.0.1:4567/Linux -> /edit/Linux
+localhost - - [22/Aug/2016:09:39:04 CST] "GET /javascript/editor/langs/markdown.js?_=1471829944743 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Linux -> /javascript/editor/langs/markdown.js?_=1471829944743
+localhost - - [22/Aug/2016:09:45:23 CST] "POST /edit/Linux HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Linux -> /edit/Linux
+localhost - - [22/Aug/2016:09:45:23 CST] "GET /Linux HTTP/1.1" 200 6703
+http://127.0.0.1:4567/edit/Linux -> /Linux
+localhost - - [22/Aug/2016:09:46:30 CST] "GET /LinuxTmp HTTP/1.1" 200 8454
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [22/Aug/2016:09:48:44 CST] "GET /edit/LinuxTmp HTTP/1.1" 200 9130
+http://127.0.0.1:4567/LinuxTmp -> /edit/LinuxTmp
+localhost - - [22/Aug/2016:09:48:44 CST] "GET /javascript/editor/langs/markdown.js?_=1471830524848 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/LinuxTmp -> /javascript/editor/langs/markdown.js?_=1471830524848
+localhost - - [22/Aug/2016:09:49:06 CST] "POST /edit/LinuxTmp HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/LinuxTmp -> /edit/LinuxTmp
+localhost - - [22/Aug/2016:09:49:06 CST] "GET /LinuxTmp HTTP/1.1" 200 8480
+http://127.0.0.1:4567/edit/LinuxTmp -> /LinuxTmp
+localhost - - [22/Aug/2016:16:51:06 CST] "GET /Linux HTTP/1.1" 200 6703
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [22/Aug/2016:16:51:09 CST] "GET /LinuxCompress HTTP/1.1" 200 8061
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [24/Aug/2016:10:05:28 CST] "GET /LinuxCompress HTTP/1.1" 200 8061
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [24/Aug/2016:10:05:29 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/LinuxCompress -> /css/editor.css
+localhost - - [24/Aug/2016:10:05:29 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/LinuxCompress -> /css/dialog.css
+localhost - - [24/Aug/2016:10:05:29 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.placeholder.js
+localhost - - [24/Aug/2016:10:05:29 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/LinuxCompress -> /javascript/editor/gollum.editor.js
+localhost - - [24/Aug/2016:10:05:34 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/LinuxCompress -> /javascript/mousetrap.min.js
+localhost - - [24/Aug/2016:10:05:34 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/LinuxCompress -> /images/icon-sprite.png
+localhost - - [25/Aug/2016:15:38:52 CST] "GET / HTTP/1.1" 302 0
+- -> /
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /css/print.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/print.css
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /css/template.css
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/jquery-1.7.2.min.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [25/Aug/2016:15:38:52 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [26/Aug/2016:16:04:07 CST] "GET /Linux HTTP/1.1" 200 6703
+- -> /Linux
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/apple-touch-icon-precomposed.png
+- -> /create/favicon.ico
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /Linux HTTP/1.1" 200 6703
+- -> /Linux
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [26/Aug/2016:16:04:08 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+== Sinatra has ended his set (crowd applauds)
+[2016-08-29 15:24:28] INFO  going to shutdown ...
+[2016-08-29 15:24:28] INFO  WEBrick::HTTPServer#start done.
+[2016-08-29 15:43:14] INFO  WEBrick 1.3.1
+[2016-08-29 15:43:14] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-08-29 15:43:14] INFO  WEBrick::HTTPServer#start: pid=613 port=4567
+localhost - - [29/Aug/2016:15:43:15 CST] "GET /Home HTTP/1.1" 200 6781
+- -> /Home
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/Home -> /css/gollum.css
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /css/editor.css HTTP/1.1" 200 17485
+http://127.0.0.1:4567/Home -> /css/editor.css
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /css/dialog.css HTTP/1.1" 200 5267
+http://127.0.0.1:4567/Home -> /css/dialog.css
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/Home -> /javascript/mousetrap.min.js
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /javascript/gollum.js HTTP/1.1" 200 10502
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /css/template.css HTTP/1.1" 200 12977
+http://127.0.0.1:4567/Home -> /css/template.css
+http://127.0.0.1:4567/Home -> /javascript/gollum.js
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/Home -> /css/print.css
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/Home -> /javascript/gollum.dialog.js
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/Home -> /javascript/gollum.placeholder.js
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 200 36822
+http://127.0.0.1:4567/Home -> /javascript/editor/gollum.editor.js
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/Home -> /images/dirty-shade.png
+localhost - - [29/Aug/2016:15:43:16 CST] "GET /images/icon-sprite.png HTTP/1.1" 200 9542
+http://127.0.0.1:4567/Home -> /images/icon-sprite.png
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Home -> /favicon.ico
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+http://127.0.0.1:4567/Home -> /create/favicon.ico
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [29/Aug/2016:15:43:29 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [29/Aug/2016:16:16:02 CST] "GET /Svn HTTP/1.1" 302 0
+http://127.0.0.1:4567/Home -> /Svn
+localhost - - [29/Aug/2016:16:16:02 CST] "GET /create/Svn HTTP/1.1" 200 6597
+http://127.0.0.1:4567/Home -> /create/Svn
+localhost - - [29/Aug/2016:16:16:02 CST] "GET /javascript/editor/langs/markdown.js?_=1472458562335 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/create/Svn -> /javascript/editor/langs/markdown.js?_=1472458562335
+localhost - - [29/Aug/2016:16:22:11 CST] "POST /create HTTP/1.1" 303 0
+http://127.0.0.1:4567/create/Svn -> /create
+localhost - - [29/Aug/2016:16:22:11 CST] "GET /Svn HTTP/1.1" 200 5864
+http://127.0.0.1:4567/create/Svn -> /Svn
+localhost - - [29/Aug/2016:16:22:18 CST] "GET /edit/Svn HTTP/1.1" 200 7404
+http://127.0.0.1:4567/Svn -> /edit/Svn
+localhost - - [29/Aug/2016:16:22:18 CST] "GET /javascript/editor/langs/markdown.js?_=1472458938827 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Svn -> /javascript/editor/langs/markdown.js?_=1472458938827
+localhost - - [29/Aug/2016:16:22:42 CST] "POST /edit/Svn HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Svn -> /edit/Svn
+localhost - - [29/Aug/2016:16:22:43 CST] "GET /Svn HTTP/1.1" 200 5900
+http://127.0.0.1:4567/edit/Svn -> /Svn
+localhost - - [29/Aug/2016:16:22:45 CST] "GET /Svn HTTP/1.1" 200 5900
+http://127.0.0.1:4567/Svn -> /Svn
+localhost - - [29/Aug/2016:16:22:52 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Svn -> /Linux
+localhost - - [29/Aug/2016:16:22:58 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/Linux -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [29/Aug/2016:16:49:09 CST] "GET /Git HTTP/1.1" 200 6790
+http://127.0.0.1:4567/Linux -> /Git
+localhost - - [29/Aug/2016:16:49:12 CST] "GET /Git HTTP/1.1" 200 6790
+http://127.0.0.1:4567/Git -> /Git
+localhost - - [29/Aug/2016:16:49:24 CST] "GET /Git_develop HTTP/1.1" 200 8690
+http://127.0.0.1:4567/Git -> /Git_develop
+localhost - - [29/Aug/2016:18:32:53 CST] "GET /Git HTTP/1.1" 200 6790
+http://127.0.0.1:4567/Git_develop -> /Git
+localhost - - [29/Aug/2016:18:32:59 CST] "GET /edit/Git HTTP/1.1" 200 8111
+http://127.0.0.1:4567/Git -> /edit/Git
+localhost - - [29/Aug/2016:18:32:59 CST] "GET /javascript/editor/langs/markdown.js?_=1472466779273 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Git -> /javascript/editor/langs/markdown.js?_=1472466779273
+localhost - - [29/Aug/2016:18:38:01 CST] "POST /edit/Git HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Git -> /edit/Git
+localhost - - [29/Aug/2016:18:38:01 CST] "GET /Git HTTP/1.1" 200 7568
+http://127.0.0.1:4567/edit/Git -> /Git
+localhost - - [29/Aug/2016:18:38:13 CST] "GET /edit/Git HTTP/1.1" 200 8679
+http://127.0.0.1:4567/Git -> /edit/Git
+localhost - - [29/Aug/2016:18:38:13 CST] "GET /javascript/editor/langs/markdown.js?_=1472467093118 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Git -> /javascript/editor/langs/markdown.js?_=1472467093118
+localhost - - [29/Aug/2016:18:38:23 CST] "POST /edit/Git HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Git -> /edit/Git
+localhost - - [29/Aug/2016:18:38:23 CST] "GET /Git HTTP/1.1" 200 7568
+http://127.0.0.1:4567/edit/Git -> /Git
+localhost - - [29/Aug/2016:19:00:09 CST] "GET /Svn HTTP/1.1" 200 5900
+http://127.0.0.1:4567/Git -> /Svn
+localhost - - [29/Aug/2016:19:00:11 CST] "GET /edit/Svn HTTP/1.1" 200 7418
+http://127.0.0.1:4567/Svn -> /edit/Svn
+localhost - - [29/Aug/2016:19:00:12 CST] "GET /javascript/editor/langs/markdown.js?_=1472468412024 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Svn -> /javascript/editor/langs/markdown.js?_=1472468412024
+localhost - - [29/Aug/2016:19:02:42 CST] "POST /edit/Svn HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Svn -> /edit/Svn
+localhost - - [29/Aug/2016:19:02:42 CST] "GET /Svn HTTP/1.1" 200 6140
+http://127.0.0.1:4567/edit/Svn -> /Svn
+localhost - - [30/Aug/2016:09:21:23 CST] "GET /Git HTTP/1.1" 200 7568
+http://127.0.0.1:4567/Svn -> /Git
+localhost - - [30/Aug/2016:09:21:29 CST] "GET /edit/Git HTTP/1.1" 200 8680
+http://127.0.0.1:4567/Git -> /edit/Git
+localhost - - [30/Aug/2016:09:21:30 CST] "GET /javascript/editor/langs/markdown.js?_=1472520090012 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Git -> /javascript/editor/langs/markdown.js?_=1472520090012
+localhost - - [30/Aug/2016:09:25:41 CST] "POST /edit/Git HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Git -> /edit/Git
+localhost - - [30/Aug/2016:09:25:41 CST] "GET /Git HTTP/1.1" 200 8449
+http://127.0.0.1:4567/edit/Git -> /Git
+localhost - - [30/Aug/2016:09:29:08 CST] "GET /Svn HTTP/1.1" 200 6140
+http://127.0.0.1:4567/Git -> /Svn
+localhost - - [30/Aug/2016:09:29:11 CST] "GET /edit/Svn HTTP/1.1" 200 7632
+http://127.0.0.1:4567/Svn -> /edit/Svn
+localhost - - [30/Aug/2016:09:29:11 CST] "GET /javascript/editor/langs/markdown.js?_=1472520551798 HTTP/1.1" 200 11837
+http://127.0.0.1:4567/edit/Svn -> /javascript/editor/langs/markdown.js?_=1472520551798
+localhost - - [30/Aug/2016:09:38:29 CST] "POST /edit/Svn HTTP/1.1" 303 0
+http://127.0.0.1:4567/edit/Svn -> /edit/Svn
+localhost - - [30/Aug/2016:09:38:29 CST] "GET /Svn HTTP/1.1" 200 6831
+http://127.0.0.1:4567/edit/Svn -> /Svn
+localhost - - [30/Aug/2016:12:45:12 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Svn -> /Linux
+localhost - - [30/Aug/2016:12:45:16 CST] "GET /LinuxCompress HTTP/1.1" 200 8098
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+== Sinatra has ended his set (crowd applauds)
+[2016-08-30 16:05:38] INFO  going to shutdown ...
+[2016-08-30 16:05:38] INFO  WEBrick::HTTPServer#start done.
+[2016-08-31 12:45:18] INFO  WEBrick 1.3.1
+[2016-08-31 12:45:18] INFO  ruby 2.0.0 (2015-04-13) [universal.x86_64-darwin15]
+== Sinatra (v1.4.7) has taken the stage on 4567 for development with backup from WEBrick
+[2016-08-31 12:45:18] INFO  WEBrick::HTTPServer#start: pid=1118 port=4567
+localhost - - [31/Aug/2016:12:45:19 CST] "GET /LinuxCompress HTTP/1.1" 200 8098
+- -> /LinuxCompress
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /css/gollum.css HTTP/1.1" 200 14856
+http://127.0.0.1:4567/LinuxCompress -> /css/gollum.css
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 200 3196
+http://127.0.0.1:4567/LinuxCompress -> /javascript/mousetrap.min.js
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 200 1203
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.placeholder.js
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /css/print.css HTTP/1.1" 200 183
+http://127.0.0.1:4567/LinuxCompress -> /css/print.css
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 200 9599
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.dialog.js
+localhost - - [31/Aug/2016:12:45:20 CST] "GET /images/dirty-shade.png HTTP/1.1" 200 939
+http://127.0.0.1:4567/LinuxCompress -> /images/dirty-shade.png
+localhost - - [31/Aug/2016:13:55:08 CST] "GET /Git_command HTTP/1.1" 200 18512
+http://127.0.0.1:4567/LinuxCompress -> /Git_command
+localhost - - [31/Aug/2016:13:55:09 CST] "GET /Git_develop HTTP/1.1" 200 8690
+http://127.0.0.1:4567/Git_command -> /Git_develop
+localhost - - [31/Aug/2016:13:55:10 CST] "GET /Git_develop HTTP/1.1" 200 8690
+http://127.0.0.1:4567/Git_develop -> /Git_develop
+localhost - - [31/Aug/2016:17:32:27 CST] "GET /Svn HTTP/1.1" 200 6831
+http://127.0.0.1:4567/Git_develop -> /Svn
+localhost - - [01/Sep/2016:09:47:59 CST] "GET /Home HTTP/1.1" 200 6818
+http://127.0.0.1:4567/Svn -> /Home
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /Git HTTP/1.1" 200 8449
+- -> /Git
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [02/Sep/2016:18:09:10 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /Git HTTP/1.1" 200 8449
+- -> /Git
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [02/Sep/2016:18:09:11 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [03/Sep/2016:18:22:02 CST] "GET /Svn HTTP/1.1" 200 6831
+http://127.0.0.1:4567/Home -> /Svn
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /javascript/jquery-1.7.2.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /javascript/jquery-1.7.2.min.js
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Svn -> /favicon.ico
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Svn -> /create/favicon.ico
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [03/Sep/2016:18:22:03 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [05/Sep/2016:10:05:20 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Svn -> /Linux
+localhost - - [05/Sep/2016:10:05:58 CST] "GET /LinuxTmp HTTP/1.1" 200 8517
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [05/Sep/2016:10:05:59 CST] "GET /fonts/fontawesome-webfont.woff?v=4.0.3 HTTP/1.1" 200 44432
+http://127.0.0.1:4567/LinuxTmp -> /fonts/fontawesome-webfont.woff?v=4.0.3
+localhost - - [05/Sep/2016:10:06:30 CST] "GET /LinuxSed HTTP/1.1" 200 6668
+http://127.0.0.1:4567/Linux -> /LinuxSed
+localhost - - [05/Sep/2016:10:06:38 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Linux -> /Linux
+localhost - - [05/Sep/2016:10:06:43 CST] "GET /LinuxTmp HTTP/1.1" 200 8517
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [05/Sep/2016:10:06:48 CST] "GET /LinuxAbTest HTTP/1.1" 200 8074
+http://127.0.0.1:4567/LinuxTmp -> /LinuxAbTest
+localhost - - [05/Sep/2016:10:06:56 CST] "GET /Mac HTTP/1.1" 200 6641
+http://127.0.0.1:4567/LinuxAbTest -> /Mac
+localhost - - [06/Sep/2016:15:45:08 CST] "GET /Git HTTP/1.1" 200 8449
+http://127.0.0.1:4567/Mac -> /Git
+localhost - - [06/Sep/2016:15:45:09 CST] "GET /Git_develop HTTP/1.1" 200 8690
+http://127.0.0.1:4567/Git -> /Git_develop
+localhost - - [07/Sep/2016:15:18:45 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Git_develop -> /Linux
+localhost - - [07/Sep/2016:15:18:49 CST] "GET /LinuxTmp HTTP/1.1" 200 8517
+http://127.0.0.1:4567/Linux -> /LinuxTmp
+localhost - - [08/Sep/2016:10:01:49 CST] "GET /Linux HTTP/1.1" 200 6740
+- -> /Linux
+localhost - - [08/Sep/2016:10:01:50 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:01:50 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+- -> /create/favicon.ico
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /Linux HTTP/1.1" 200 6740
+- -> /Linux
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [08/Sep/2016:10:01:51 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [08/Sep/2016:10:04:44 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/LinuxTmp -> /Linux
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /css/dialog.css HTTP/1.1" 304 0
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /css/editor.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /css/editor.css
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /css/template.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /css/dialog.css
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /javascript/gollum.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.js
+http://127.0.0.1:4567/LinuxCompress -> /css/template.css
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /javascript/editor/gollum.editor.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /javascript/editor/gollum.editor.js
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /images/icon-sprite.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /images/icon-sprite.png
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /favicon.ico HTTP/1.1" 302 0
+http://127.0.0.1:4567/Linux -> /favicon.ico
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+http://127.0.0.1:4567/Linux -> /create/favicon.ico
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [08/Sep/2016:10:04:45 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [08/Sep/2016:10:04:48 CST] "GET /LinuxSSH HTTP/1.1" 200 6859
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [08/Sep/2016:10:04:52 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/LinuxSSH -> /Linux
+localhost - - [08/Sep/2016:10:38:52 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Linux -> /Linux
+localhost - - [08/Sep/2016:10:38:57 CST] "GET /Git HTTP/1.1" 200 8449
+http://127.0.0.1:4567/Linux -> /Git
+localhost - - [08/Sep/2016:10:38:58 CST] "GET /Git_develop HTTP/1.1" 200 8690
+http://127.0.0.1:4567/Git -> /Git_develop
+localhost - - [08/Sep/2016:10:42:18 CST] "GET /Git HTTP/1.1" 200 8449
+http://127.0.0.1:4567/Git_develop -> /Git
+localhost - - [08/Sep/2016:10:43:49 CST] "GET /Git_command HTTP/1.1" 200 18512
+http://127.0.0.1:4567/Git -> /Git_command
+localhost - - [09/Sep/2016:14:41:58 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/Git_command -> /Linux
+localhost - - [09/Sep/2016:14:42:01 CST] "GET /LinuxCompress HTTP/1.1" 200 8098
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [10/Sep/2016:09:39:01 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/LinuxCompress -> /Linux
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /css/gollum.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /css/gollum.css
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /css/print.css HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /css/print.css
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /javascript/mousetrap.min.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /javascript/mousetrap.min.js
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /javascript/gollum.placeholder.js HTTP/1.1" 304 0
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /javascript/gollum.dialog.js HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.placeholder.js
+http://127.0.0.1:4567/LinuxCompress -> /javascript/gollum.dialog.js
+localhost - - [10/Sep/2016:09:39:02 CST] "GET /images/dirty-shade.png HTTP/1.1" 304 0
+http://127.0.0.1:4567/LinuxCompress -> /images/dirty-shade.png
+localhost - - [10/Sep/2016:09:39:05 CST] "GET /LinuxSSH HTTP/1.1" 200 6859
+http://127.0.0.1:4567/Linux -> /LinuxSSH
+localhost - - [10/Sep/2016:09:39:11 CST] "GET /LinuxSSH HTTP/1.1" 200 6859
+http://127.0.0.1:4567/LinuxSSH -> /LinuxSSH
+localhost - - [10/Sep/2016:09:39:16 CST] "GET /LinuxSSH HTTP/1.1" 200 6859
+http://127.0.0.1:4567/LinuxSSH -> /LinuxSSH
+localhost - - [10/Sep/2016:13:58:58 CST] "GET /LinuxSSH HTTP/1.1" 200 6859
+http://127.0.0.1:4567/LinuxSSH -> /LinuxSSH
+localhost - - [10/Sep/2016:14:28:21 CST] "GET /Linux HTTP/1.1" 200 6740
+http://127.0.0.1:4567/LinuxSSH -> /Linux
+localhost - - [10/Sep/2016:14:28:24 CST] "GET /LinuxCompress HTTP/1.1" 200 8098
+http://127.0.0.1:4567/Linux -> /LinuxCompress
+localhost - - [12/Sep/2016:10:57:53 CST] "GET /Linux HTTP/1.1" 200 6740
+- -> /Linux
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /favicon.ico HTTP/1.1" 302 0
+- -> /favicon.ico
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /create/favicon.ico HTTP/1.1" 200 6633
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/favicon.ico
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /Linux HTTP/1.1" 200 6740
+- -> /Linux
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 302 0
+- -> /apple-touch-icon-precomposed.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /create/apple-touch-icon-precomposed.png HTTP/1.1" 200 6696
+- -> /create/apple-touch-icon-precomposed.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /apple-touch-icon.png HTTP/1.1" 302 0
+- -> /apple-touch-icon.png
+localhost - - [12/Sep/2016:10:57:54 CST] "GET /create/apple-touch-icon.png HTTP/1.1" 200 6660
+- -> /create/apple-touch-icon.png
+== Sinatra has ended his set (crowd applauds)
+[2016-09-12 14:09:43] INFO  going to shutdown ...
+[2016-09-12 14:09:43] INFO  WEBrick::HTTPServer#start done.
