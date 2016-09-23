@@ -1,3 +1,3 @@
 ***
 
-* [Storm集群搭建](JStorm_create)
+* [Storm集群搭建](JStormCreate)
