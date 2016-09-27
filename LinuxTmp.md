@@ -4,6 +4,7 @@
 
 ***
 
+* [集群命令pdsh](http://ixdba.blog.51cto.com/2895551/1550184/)
 * [ab test](LinuxAbTest)
 
 * 恢复.swp文件
