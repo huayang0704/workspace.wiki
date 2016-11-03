@@ -9,7 +9,7 @@
   * [目录](LinuxDirectory)
   * [权限](LinuxPermission)
 
-* [Linux安装](LiunxInstall)
+* [Linux安装](LinuxInstall)
 * [Linux Shell]()
   * [Shell脚本编程基础]()
   * [高级Shell脚本编程]()
