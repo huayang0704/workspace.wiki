@@ -16,8 +16,14 @@
   * hadoop fs -ls  /user/hive/warehouse/table_name/yyyymm=201601|awk -F ' ' '{print $5}'|awk '{a+=$1}END
   *  hadoop fs -du /user/hive/warehouse/table_name|awk '{ SUM += $1 } END { print SUM/(1024*1024*1024)}'(单位G)
 
+* 去掉重复数据row_number
 
-* 行转列
+```
+select * from (
+  select *,row_number() over (partition by COL1 order by COL2 asc) num from table
+ ) t where t.num=1;
+表示根据COL1分组,在分组内按照COL2排序,num=1取第一条数据
+```
 
 
 * 设置任务名字
