@@ -1,9 +1,10 @@
 ***
 
 1. 功能：将hive数据发送到kafka中
-2. 注意：多表关联时将最终的数据写到一张表中，然后调用udf函数处理，比直接调用udf函数效率高很多
-3. 代码
+2. 注意：多表关联时将最终的结果数据写到一张表中，然后调用udf函数处理，比直接调用udf函数效率高很多
+3. java代码
   * CSTHiveToKafka.java
+
 ```
 import cst.stream.tool.DBTools;
 import kafka.javaapi.producer.Producer;
@@ -71,7 +72,7 @@ public class CSTHiveToKafka extends GenericUDF {
 
 ```
 
-  * DBTool.java（kafka地址等参数使用的zk配置文件，可以根据自己需求直接填写）
+  * DBTool.java（kafka地址等参数使用的zk配置文件，可以根据自己参数初始化一个Properties prop）
 ```
 package cst.stream.tool;
 
@@ -281,6 +282,74 @@ public class DBTools {
 
 ```
 
+4.hive sql
+
+  * 将结果数据写到resultTable表中
+use ods;
+insert into table ${hivevar:resultTable} partition(dt=${hivevar:cmonth})
+select concat_ws(',',a.carid,a.din,a.home_province,a.home_city,a.home_area,a.home_adcode,'1') from(
+  	select carid,din,home_province,home_city,home_area,home_adcode from ${hivevar:table} where month_id=${hivevar:cmonth} and home_province is not null and home_province !=''
+  	) a
+left outer join(
+  	select din from ${hivevar:table} where month_id=${hivevar:pmonth} and home_province is not null and home_province !=''
+  	) b
+ on (a.din = b.din)
+where b.din is  NULL
+union all
+select concat_ws(',',a.carid,a.din,a.home_province,a.home_city,a.home_area,a.home_adcode,'2') from(
+        select carid,din,home_province,home_city,home_area,home_adcode from ${hivevar:table} where month_id=${hivevar:cmonth} and home_province is not null and home_province !=''
+    ) a 
+join(
+    select din,home_adcode from ${hivevar:table} where month_id=${hivevar:pmonth} and home_province is not null and home_province !=''
+    ) b 
+on (a.din = b.din)
+where a.home_adcode != b.home_adcode
+
+```
+
+  * kafka同步数据
+
+```
+use ods;
+add jar ${jar_file};
+create temporary function hive2kafka as 'cst.stream.open.CSTHiveToKafka';
+select hive2kafka(diff) from ${hivevar:table};
+
+```
+
+  * 脚本
+
+```
+#!/bin/bash
+source ~/.bash_profile
+source /etc/profile
+
+CUR_DATE=`date "+%Y-%m-%d %H:%M:%S"`
+echo "------------------"$CUR_DATE
+
+JAR_FILE="/path/hivetool-1.0.0-jar-with-dependencies.jar"
+TABLE="t1"
+DIFF_TABLE="t2"
+CMONTH=`date -d "1 month ago" "+%Y%m"`
+PMONTH=`date -d "2 month ago" "+%Y%m"`
+BASE_FILE="path1"
+DATA_HQL_FILE=$BASE_FILE"/data_diff_home_area.hql"
+H2K_HQL_FILE=$BASE_FILE"/hive2kafka.hql"
+
+CMD1="hive --hivevar table=$TABLE --hivevar cmonth=$CMONTH --hivevar pmonth=$PMONTH -f $DATA_HQL_FILE"
+CMD2="hive --hivevar jar_file=$JAR_FILE --hivevar table=$DIFF_TABLE --hivevar cmonth=$CMONTH --hivevar pmonth=$PMONTH -f $H2K_HQL_FILE"
+echo $CMD1
+echo $CMD2
+$CMD1
+$CMD2
+
+END_DATE=`date "+%Y-%m-%d %H:%M:%S"`
+echo "------------------"$END_DATE
+
+```
+
+
+```
 
 
 ***
