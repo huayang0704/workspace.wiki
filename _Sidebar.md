@@ -25,7 +25,7 @@
   * [Storm]()
   * [HBase](HBase)
   * [Redis](Redis)
-  * [Kafka]()
+  * [Kafka](Kafka)
   * [Zookeeper]()
   * [Flume]()
   * [Mysql](Mysql)
