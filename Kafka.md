@@ -1,5 +1,7 @@
 ***
 
+* [kafka install](KafkaInstall)
+
 * 客户端消费数据
 
 ```
