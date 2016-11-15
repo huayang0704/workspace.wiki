@@ -285,6 +285,9 @@ public class DBTools {
 4.hive sql
 
   * 将结果数据写到resultTable表中
+
+```
+
 use ods;
 insert into table ${hivevar:resultTable} partition(dt=${hivevar:cmonth})
 select concat_ws(',',a.carid,a.din,a.home_province,a.home_city,a.home_area,a.home_adcode,'1') from(
@@ -345,9 +348,6 @@ $CMD2
 
 END_DATE=`date "+%Y-%m-%d %H:%M:%S"`
 echo "------------------"$END_DATE
-
-```
-
 
 ```
 
