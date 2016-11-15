@@ -1,5 +1,7 @@
 ***
 
+* [git install](GitInstall)
+
 * 添加忽略文件的方式
 
 
