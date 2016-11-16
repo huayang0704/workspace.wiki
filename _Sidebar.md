@@ -26,7 +26,7 @@
   * [HBase](HBase)
   * [Redis](Redis)
   * [Kafka](Kafka)
-  * [Zookeeper]()
+  * [Zookeeper](Zookeeper)
   * [Flume]()
   * [Mysql](Mysql)
 * [Programming language]()
