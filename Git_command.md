@@ -1,3 +1,12 @@
+***
+
+* 创建分支,在master分支的基础上创建develop分支
+
+```
+git checkout master
+git checkout -b develop master
+```
+
 
 推送本地分支到远程分支
  git push --set-upstream origin feature-3.0
@@ -308,7 +317,6 @@ git reset --hard origin/master
 
 
 git log
-
 
 
 
