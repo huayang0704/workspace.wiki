@@ -1,10 +1,14 @@
 ***
 
 * 创建分支,在master分支的基础上创建develop分支
-
 ```
 git checkout master
 git checkout -b develop master
+```
+
+* 上传分支
+```
+git push --set-upstream origin v1.5.9
 ```
 
 
@@ -317,7 +321,6 @@ git reset --hard origin/master
 
 
 git log
-
 
 
 
