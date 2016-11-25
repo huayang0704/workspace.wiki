@@ -12,6 +12,8 @@
 
 ```
 ./kafka-console-producer.sh --broker-list 172.16.1.182:9092 --topic open.sys.home
+0.9版本之后:
+./kafka-console-consumer.sh --bootstrap-server localhost:9093 --topic test --new-consumer --consumer.config client-ssl.properties
 
 ```
 
