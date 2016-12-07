@@ -2,6 +2,9 @@
 
 * [git install](GitInstall)
 
+* 解决冲突
+  * [git rebase](http://blog.csdn.net/mad1989/article/details/16885569)
+
 * 添加忽略文件的方式
 
 
@@ -77,7 +80,6 @@
 * 需要先pull才能push
  * git pull
  * git push origin feedback
-
 
 
 
