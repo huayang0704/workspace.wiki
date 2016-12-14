@@ -1,5 +1,8 @@
 ***
 
+* 安装ab
+  * sudo yum install httpd-tools
+
 * ab
   * ab是apache自带的压力测试工具，ab命令在apache安装目录的bin目录下，如果是yum安装，ab默认在/usr/bin下，which ab查看。
   * ab --help 可以帮助信息
