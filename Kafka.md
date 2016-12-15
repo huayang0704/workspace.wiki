@@ -2,6 +2,11 @@
 
 * [kafka install](KafkaInstall)
 
+* 启动kafka
+```
+./kafka-server-start.sh -daemon ../config/server.properties 
+```
+
 * 客户端消费数据
 
 ```
