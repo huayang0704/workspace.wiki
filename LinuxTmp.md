@@ -60,6 +60,7 @@
 
 ```
 * 查看操作系统
+     * lsb_release -a
      * head -n 1 /etc/issue
      * cat /proc/version
 
