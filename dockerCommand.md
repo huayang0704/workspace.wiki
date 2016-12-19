@@ -62,4 +62,9 @@ docker kill $(docker ps -a -q)
 docker rm $(docker ps -a -q)
 ```
 
+* 查看日志
+```
+docker logs containerId
+```
+
 ***
