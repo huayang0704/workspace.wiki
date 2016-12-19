@@ -57,4 +57,9 @@ sudo docker commit 641b8af48c92 slave
 docker kill $(docker ps -a -q)
 ```
 
+* 删除启动失败的容器
+```
+docker rm $(docker ps -a -q)
+```
+
 ***
