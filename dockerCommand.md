@@ -47,5 +47,9 @@ docker run -it containerId(imageId) /bin/bash
 docker exec -it containerId /bin/bash
 ```
 
+* 提交docker
+```
+sudo docker commit 641b8af48c92 slave
+```
 
 ***
