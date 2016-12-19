@@ -52,4 +52,9 @@ docker exec -it -v /home/hadoop:/data containerId /bin/bash
 sudo docker commit 641b8af48c92 slave
 ```
 
+* 批量删除运行和停止的容器
+```
+docker kill $(docker ps -a -q)
+```
+
 ***
