@@ -44,7 +44,7 @@ docker run -it containerId(imageId) /bin/bash
 
 * 进入运行的容器
 ```
-docker exec -it containerId /bin/bash
+docker exec -it -v /home/hadoop:/data containerId /bin/bash
 ```
 
 * 提交docker
