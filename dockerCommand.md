@@ -6,6 +6,11 @@ sudo systemctl start docker
 sudo systemctl stop docker
 ```
 
+* dockerfile方式创建镜像
+```
+docker build -t imageName .
+```
+
 * 查看所有镜像
 ```
 docker images
