@@ -35,4 +35,9 @@ docker logs containerId //查看容器日志
 sudo docker commit 641b8af48c92 slave
 ```
 
+* 拉取docker
+```
+docker pull centos
+```
+
 ***
