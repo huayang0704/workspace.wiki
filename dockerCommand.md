@@ -35,9 +35,23 @@ docker logs containerId //查看容器日志
 sudo docker commit 641b8af48c92 slave
 ```
 
+* 上传镜像
+```
+修改 /etc/sysconfig/docker文件 在OPTIONS中新增 --insecure-registry 172.16.250.1
+docker login 172.16.250.1 //登录输入账号密码
+docker tag api:0.8  172.16.250.1/stream/api:0.8 //已经打好镜像可以省略这一步
+docker push 172.16.250.1/stream/api:0.8
+```
+
 * 拉取docker
 ```
 docker pull centos
+```
+
+* 卸载docker
+```
+yum list installed | grep docker
+yum -y remove something //something表示上一条命令显示的结果
 ```
 
 ***
