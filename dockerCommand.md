@@ -1,75 +1,38 @@
 ***
 
-* 启动&停止docker服务
+* docker服务
 ```
-sudo systemctl start docker
-sudo systemctl stop docker
-```
-
-* dockerfile方式创建镜像
-```
-docker build -t imageName .
+sudo systemctl start docker //启动
+sudo systemctl stop docker //停止
 ```
 
-* 查看所有镜像
+* 镜像命令
 ```
-docker images
+docker build -t imageName .   //dockerfile创建镜像
+docker images  //查看所有镜像
+docker mi imageId //删除镜像
+
 ```
 
-* 正在运行的镜像
+* 容器命令
 ```
-docker ps
-```
-
-* 停止的镜像
-```
-docke ps -a(-l)
-```
-
-* 删除镜像
-```
-docker rmi imageId
-```
-
-* 删除停止的容器
-```
-docker rm containerId
-```
-
-* 启动&停止容器
-```
-docker run -d -p 8081:8080 repository:tag
-docker stop containerId
-```
-
-* 进入停止的容器
-```
-docker run -it containerId(imageId) /bin/bash
-```
-
-* 进入运行的容器
-```
-docker exec -it -v /home/hadoop:/data containerId /bin/bash
+docker run -d -p 8081:8080 repository:tag //启动容器
+docker run -d -p 8081:8080 -v /etc/hosts:/etc/hosts 172.16.250.1/stream/api:0.2 //挂载目录的方式启动容器
+docker stop containerId //停止容器
+docker ps  //查看正在运行的容器
+docker ps -a //查看所有停止的容器
+docker ps -l //查看最近停止的容器
+docker rm containerId  //删除停止的容器 
+docker run -it containerId(imageId) /bin/bash //进入镜像环境
+docker exec -it -v /home/hadoop:/data containerId /bin/bash 进入运行的容器环境
+docker kill $(docker ps -a -q) //批量删除运行和停止的容器
+docker rm $(docker ps -a -q) //删除启动失败的容器
+docker logs containerId //查看容器日志
 ```
 
 * 提交docker
 ```
 sudo docker commit 641b8af48c92 slave
-```
-
-* 批量删除运行和停止的容器
-```
-docker kill $(docker ps -a -q)
-```
-
-* 删除启动失败的容器
-```
-docker rm $(docker ps -a -q)
-```
-
-* 查看日志
-```
-docker logs containerId
 ```
 
 ***
