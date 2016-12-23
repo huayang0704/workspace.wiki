@@ -22,9 +22,6 @@ sudo yum install docker
 
 * [编写Dockerfile](Dockerfile)
 
-* 下载一个基本镜像
-```
-docker pull centos
 ```
 
 ***
