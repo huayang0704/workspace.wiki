@@ -22,6 +22,5 @@ sudo yum install docker
 
 * [编写Dockerfile](Dockerfile)
 
-```
 
 ***
