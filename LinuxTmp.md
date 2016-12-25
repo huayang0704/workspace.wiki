@@ -26,12 +26,10 @@
     * df -h
 ***
 
-* 按照文件名查找文件
-  * find / - name filename
-***
-
-* 查找文件内容
-  * grep "string" */*.pb
+* 查找
+  * find / - name filename    //按照文件名查找   
+  * grep "string" */*.pb  //查找文件内容
+  * find . -name "*.xml" //递归查找所有xml文件
 ***
 
 * 后台运行程序
