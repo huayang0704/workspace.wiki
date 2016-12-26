@@ -27,9 +27,11 @@
 ***
 
 * 查找
-  * find / - name filename    //按照文件名查找   
+  * find / - name filename    //按照文件名查找  
+  * find . -name "*.xml" //递归查找所有xml文件 
   * grep "string" */*.pb  //查找文件内容
-  * find . -name "*.xml" //递归查找所有xml文件
+  * grep -H 'spring' *.xml //查找所有包含spring的xml文件 
+
 ***
 
 * 后台运行程序
