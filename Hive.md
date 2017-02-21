@@ -35,4 +35,10 @@ set mapred.job.name=browser_play_video_${day}_xuehaixia;
 （set mapred.job.priority=VERY_HIGH;）
 ```
 
+* 删除分区
+```
+ALTER TABLE shphonefeature DROP IF EXISTS PARTITION(year = 2015, month = 10, day = 1);
+```
+
+
 ***
