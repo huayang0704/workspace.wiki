@@ -56,6 +56,8 @@
     * 内容为：datasys(密码)
     * 命令： sudo rsync -avz --password-file=/etc/rsyncd.secrets /data1/huayang/top_tag/data/origin datasys@10.77.136.83::input_hotmblog -r （-r表示同步目录）
 
+* [tmux](http://blog.csdn.net/hcx25909/article/details/7602935)
+
 * 查看系统消息
 
 ```
