@@ -80,4 +80,14 @@
      * cat /proc/cpuinfo | grep "cores" | uniq 
 ```
 
+*释放缓存
+
+```
+echo 1 > /proc/sys/vm/drop_caches
+echo 2 > /proc/sys/vm/drop_caches
+echo 3 > /proc/sys/vm/drop_caches
+
+```
+
+
 ***
