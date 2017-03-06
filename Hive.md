@@ -17,10 +17,12 @@
 * 查看分区表的大小(byte)
   * hadoop fs -ls  /user/hive/warehouse/table_name/yyyymm=201601|awk -F ' ' '{print $5}'|awk '{a+=$1}END
   *  hadoop fs -du /user/hive/warehouse/table_name|awk '{ SUM += $1 } END { print SUM/(1024*1024*1024)}'(单位G)
+
+
 * 查看建表语句
-  ```   
+```   
   show create table table name
-```
+```    
 
 * 去掉重复数据row_number
 
