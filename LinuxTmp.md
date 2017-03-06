@@ -80,7 +80,7 @@
      * cat /proc/cpuinfo | grep "cores" | uniq 
 ```
 
-*释放缓存
+*释放linux内存缓存
 
 ```
 echo 1 > /proc/sys/vm/drop_caches
