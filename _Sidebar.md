@@ -30,6 +30,7 @@
   * [Flume]()
   * [Mysql](Mysql)
   * [Docker](Docker)
+  * [Sqoop](Sqoop)
 * [Programming language]()
   * [Java]()
   * [Python](Python)
