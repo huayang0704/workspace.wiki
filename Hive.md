@@ -2,6 +2,8 @@
 
 * [hive2kafka udf](Hive2Kafka)
 * [Hive随机抽样](http://www.tuicool.com/articles/MZFVFb)
+* [hive insert方式](Hive2Inster)
+
 * 执行hql语句
   * hive -e "select * from test where dt=20160622 limit 10"
 * 执行hql文件
