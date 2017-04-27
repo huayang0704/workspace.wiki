@@ -58,14 +58,17 @@ git config --unset remote.origin.url
         git add .
         git commit -m “fixed some bugs”
         git tag -a 0.1.3 -m “Release version 0.1.3″ (-a 0.1.3是增加 名为0.1.3的标签, -m 后面跟着的是标签的注释)
-3.分享提交标签到远程服务器上
-    git push origin master
-    git push origin --tags
-    –tags参数表示提交所有tag至服务器端，普通的git push origin master操作不会推送标签到服务器端。
+3.提交标签到远程服务器上
+    git push origin tag_name,提交单个tag
+    git push origin --tags, –tags参数表示提交所有tag至服务器端，普通的git push origin master操作不会推送标签到服务器端。
 4.删除标签的命令
     git tag -d 0.1.3
 5.删除远端服务器的标签
-    git push origin :refs/tags/0.1.3    
+    git push origin :refs/tags/0.1.3 
+6.切换到指定的tag
+    git checkout v0.1.0
+切换到tag历史记录会处在分离头指针状态，这个是的修改是很危险的，在切换回主线时如果没有合并，之前的修改提交基本都会丢失，如果需要修改可以尝试git checkout -b branch tag创建一个基于指定tag的分支，例如：git checkout -b tset v0.1.0  这个时候就会在分支上进行开发，之后可以切换到主线合并
+
 ```   
 
 ***
@@ -76,7 +79,6 @@ git config --unset remote.origin.url
 * [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
 ***
-
 
 
 
