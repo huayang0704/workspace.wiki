@@ -1,5 +1,30 @@
 ***
 
+* 恢复文件    
+  * 取消本地修改(或者暂存本地修改,可恢复)    
+```   
+git stash，暂存修改 
+git stash pop,恢复暂存修改的信息
+```     
+  * 取消add的文件    
+```
+git reset HEAD,恢复全部add的文件
+git reset xx/xx.file,恢复指定add的文件
+```      
+  * 取消commit的文件
+```     
+git log,查看提交日志
+git reset commit_id,commit_id是第二次的commit_id(保留修改)
+```     
+  * 回退版本     
+```    
+git log,查看commit_id
+git reset --hard commit_id,回退到某一版本(不保留修改)
+git push -f，强制更新
+```   
+
+
+
 * 创建分支,在master分支的基础上创建develop分支
 ```
 git checkout master
