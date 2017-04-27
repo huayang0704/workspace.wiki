@@ -1,12 +1,14 @@
 ***
 
-* [git install](GitInstall)
+* install      
+```
+[git install](GitInstall)
+```
 
 * 解决冲突
   * [git rebase](http://blog.csdn.net/mad1989/article/details/16885569)
 
 * 添加忽略文件的方式
-
 
   * 方式一，全局设置排除文件，对所有的项目所有coder有效
 
