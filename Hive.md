@@ -4,12 +4,18 @@
 * [Hive随机抽样](http://www.tuicool.com/articles/MZFVFb)
 * [hive insert方式](Hive2Inster)
 
-* 执行hql语句
-  * hive -e "select * from test where dt=20160622 limit 10"
-* 执行hql文件
-  * hive --hivevar dt=20160622 -f "test.hql"
-  * hive --hivevar dt=20160622 --hivevar city=cq -f "test.hql"
+* 执行hql语句   
+```    
+hive -e "select * from test where dt=20160622 limit 10"     
+```    
+* 执行hql文件     
+```        
+hive --hivevar dt=20160622 -f "test.hql"
+hive --hivevar dt=20160622 --hivevar city=cq -f "test.hl"       
+```      
 
+* 查看元数据      
+```     
 * 查看表字段信息
   * desc table;
 * 查看表的字段信息及元数据存储路径
@@ -19,7 +25,7 @@
 * 查看分区表的大小(byte)
   * hadoop fs -ls  /user/hive/warehouse/table_name/yyyymm=201601|awk -F ' ' '{print $5}'|awk '{a+=$1}END
   *  hadoop fs -du /user/hive/warehouse/table_name|awk '{ SUM += $1 } END { print SUM/(1024*1024*1024)}'(单位G)
-
+```      
 
 * 查看建表语句
 ```   
