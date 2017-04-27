@@ -15,9 +15,7 @@ git config --global color.interactive auto
 设置别名:git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'"
 查看日志:git lg
 普通日志：git log
-```      
-* 解决冲突
-  * [git rebase](http://blog.csdn.net/mad1989/article/details/16885569)     
+```         
 
 * 添加忽略文件的方式
 
@@ -40,6 +38,18 @@ git config --global color.interactive auto
 1. 将要排除的文件或者目录添加到 .git/info/exclude
 ```
 
+* 修改用户名和密码及全局变量    
+```    
+git config --list
+git config --global user.name "huayang"
+git config user.email huayang0704@gmail.com
+git config --global remote.origin.url "http://@git.intra.weibo.com/datastrategy/weistreamng.git"
+git config --global remote.origin.url "http://git.intra.weibo.com/datastrategy/weistreamng.git"
+git config --unset remote.origin.url
+删除全局变量：git config --global --unset remote.origin.url
+
+```   
+
 * Git tag
 
 ```
@@ -55,26 +65,17 @@ git config --global color.interactive auto
 4.删除标签的命令
     git tag -d 0.1.3
 5.删除远端服务器的标签
-    git push origin :refs/tags/0.1.3
-
-```
+    git push origin :refs/tags/0.1.3    
+```   
 
 ***
 
+* 解决冲突
+  * [git rebase](http://blog.csdn.net/mad1989/article/details/16885569)
+
 * [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
-* 修改用户名和密码及全局变量    
-```    
-git config --list
-git config --global user.name "huayang"
-git config user.email huayang0704@gmail.com
-git config --global remote.origin.url "http://@git.intra.weibo.com/datastrategy/weistreamng.git"
-git config --global remote.origin.url "http://git.intra.weibo.com/datastrategy/weistreamng.git"
-git config --unset remote.origin.url
-删除全局变量：git config --global --unset remote.origin.url
-
-```    
-
+ 
 
 
 
