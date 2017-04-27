@@ -32,24 +32,22 @@ hive --hivevar dt=20160622 --hivevar city=cq -f "test.hl"
   show create table table name
 ```    
 
-* 去掉重复数据row_number
-
-```
+* 去掉重复数据row_number       
+```    
 select * from (
   select *,row_number() over (partition by COL1 order by COL2 asc) num from table
  ) t where t.num=1;
 表示根据COL1分组,在分组内按照COL2排序,num=1取第一条数据
-```
+```     
 
-
-* 设置任务名字
+* 设置任务名字     
 ```
 set mapred.job.queue.name=mbu-mobile-userprofile-off;
 set mapred.job.name=browser_play_video_${day}_xuehaixia;
 （set mapred.job.priority=VERY_HIGH;）
-```
+```    
 
-* 删除分区
+* 删除分区     
 ```
 ALTER TABLE shphonefeature DROP IF EXISTS PARTITION(year = 2015, month = 10, day = 1);
 ```
