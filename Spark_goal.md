@@ -1,4 +1,4 @@
-### 需要掌握的技能：[参考如何成为spark高手](http://www.bi168.cn/thread-3767-1-1.html)    
+###  需要掌握的技能：[参考如何成为spark高手](http://www.bi168.cn/thread-3767-1-1.html)    
 ***          
 ###### 第一阶段：精通Scala
 ```
