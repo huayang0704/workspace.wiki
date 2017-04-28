@@ -1,6 +1,7 @@
 ###  需要掌握的技能：[参考如何成为spark高手](http://www.bi168.cn/thread-3767-1-1.html)    
 ***             
-###### 第一阶段：精通Scala
+
+###### 第一阶段：精通Scala  
 ```
     * 熟练掌握Scala语言，尤其是Scala的trait、apply、函数式编程、泛型、逆变和协变等
 ```   
