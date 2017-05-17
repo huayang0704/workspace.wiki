@@ -9,7 +9,7 @@
     * [develop](Git_develop)
   * [Svn](Svn)
   * [Maven](Maven)
-  * [Idea]()
+  * [Idea](idea)
   * [Vim](Vim_keymap)
   * [Mac](Mac)
     * [Keymap](Mac_keymap)
