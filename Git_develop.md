@@ -1,6 +1,5 @@
 
-
-主分支Master
+##### 主分支Master
 代码库中应该有且仅有一个主分支，所有提供给用户使用的正式版本都在这个分支上发布，版本库初始化以后，默认就是在主分支上进行开发。
 ![图1](https://github.com/huayang0704/workspace/wiki/pic/git_pic/1.png)
 
