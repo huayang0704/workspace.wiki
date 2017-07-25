@@ -15,13 +15,14 @@ git merge --no-f develop #对Develop分支发布到Master分支的命令
 
 ![图2](https://github.com/huayang0704/workspace/wiki/pic/git_pic/2.png)
 
-临时性分支
-功能分支 feature
-预发布分支 release
-修补bug分支 fixbug
-这三种分支属于临时性需要，使用完以后，应该删除，使得代码库的常设分支始终只有Master、Develop。
+##### 临时性分支
+##### 功能分支 feature
+##### 预发布分支 release
+##### 修补bug分支 fixbug
+* 这三种分支属于临时性需要，使用完以后，应该删除，使得代码库的常设分支始终只有Master、Develop。
 
-功能分支：feature
+##### 功能分支：feature
+```     
 为了开发某种特定功能，从Develop分支分出来，开发完成后，再并入Develop。
 功能分支的命名，feature-*的形式
 创建一个功能分支：
@@ -32,8 +33,10 @@ git merge --no-ff feature-x
 删除feature分支：
 git branch -d feature-x
 ![图3](https://github.com/huayang0704/workspace/wiki/pic/git_pic/3.png)
+```
 
-修复bug分支
+##### 修复bug分支
+```   
 软件正式发布以后难免会出现bug，这时需要创建一个分支，进行bug修补，修补分支是从Master分支上面分下来的，修补结束以后，再合并进Master、Develop分支，命名方式fixbug-*的形式
 创建一个修补bug分支：
 git checkout -b fixbug-0.1 master
@@ -46,9 +49,12 @@ git checkout develop
 git merge --no-ff fixbug-0.1
 最后删除修补分支
 git branch -d fixbug-0.1
+```
+
 ![图4](https://github.com/huayang0704/workspace/wiki/pic/git_pic/4.png)
 
-预发布分支
+##### 预发布分支
+```     
 在发布正式版本之前(即合并到Master分支之前)，我们可能需要有一个预发布的版本进行测试。预发布分支是从Develop分支分出来的，预发布结束以后，必须合并进Develop和Master分支。命名方式release-*形式。
 创建一个预发布分支：
 git checkout -b release-1.2 develop
@@ -61,8 +67,8 @@ git checkout develop
 git merge --no-ff release-1.2
 删除分支
 git branch -d release-1.2
-          
-
+```
+         
 
 
 
