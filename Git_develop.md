@@ -1,16 +1,18 @@
-
-##### 主分支Master
-代码库中应该有且仅有一个主分支，所有提供给用户使用的正式版本都在这个分支上发布，版本库初始化以后，默认就是在主分支上进行开发。
+##### 主分支 Master
+* 代码库中应该有且仅有一个主分支，所有提供给用户使用的正式版本都在这个分支上发布，版本库初始化以后，默认就是在主分支上进行开发。
 ![图1](https://github.com/huayang0704/workspace/wiki/pic/git_pic/1.png)
 
-开发分支Develop
-日常开发应该在开发分支上完成，我们叫做Develop。
+##### 开发分支 Develop
+* 日常开发应该在开发分支上完成，我们叫做Develop。
+```   
 这个分支可以用来生成代码的最新隔夜版本(nightly)。如果想正式对外发布，就在Master分支上，对Develop分支进行合并(merge)。
 Git创建Develop分支的命令：
 git checkout -b develop master
 将Develop分支发布到Master分支的命令：
 git checkout master #切换到Master分支
 git merge --no-f develop #对Develop分支发布到Master分支的命令
+```  
+
 ![图2](https://github.com/huayang0704/workspace/wiki/pic/git_pic/2.png)
 
 临时性分支
