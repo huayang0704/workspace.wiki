@@ -1,9 +1,13 @@
 ***
 
+* 下载解压
 ```
 wget https://github.com/git/git/archive/master.zip
 unzip v2.10.0.zip
 cd git-2.10.0
+```
+* 编译
+```   
 make
 ---
 如果出现错误：
