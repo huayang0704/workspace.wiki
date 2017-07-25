@@ -150,28 +150,30 @@ c
 ``` 
    
 * 不顺利的代码提交流程
-
+```    
 在git push后出现错误可能是因为其他人提交了代码，而使你的本地代码库版本不是最新。
 这时你需要先git pull代码后，检查是否有文件冲突。
 没有文件冲突的话需要重新走一遍代码提交流程add —> commit —> push。
 解决文件冲突在后面说。
-
-git顺利的提交代码流程
-
+```
+     
+* git顺利的提交代码流程
+```     
 查看修改的文件git status；
 为了谨慎检查一下代码git diff；
 添加修改的文件git add dirname1/filename1.py dirname2/filenam2.py，新加的文件也是直接add就好了；
 添加修改的日志git commit -m "fixed:修改了上传文件的逻辑"；
 提交代码git push，如果提交失败的可能原因是本地代码库版本不是最新。
-
-理解github的pull request
-
+```    
+* 理解github的pull request
+```    
 有 一个仓库，叫Repo A。你如果要往里贡献代码，首先要Fork这个Repo，于是在你的Github账号下有了一个Repo A2,。然后你在这个A2下工作，Commit，push等。然后你希望原始仓库Repo A合并你的工作，你可以在Github上发起一个Pull Request，意思是请求Repo A的所有者从你的A2合并分支。如果被审核通过并正式合并，这样你就为项目A做贡献了。
 
 http://zhidao.baidu.com/question/1669154493305991627.html
+```
 
-一些错误处理
-
+* 一些错误处理
+```     
 "pathspec 'branch' did not match any file(s) known to git."错误
 
 git checkout master
@@ -203,8 +205,7 @@ Everything up-to-date
 然后把生成的密钥复制到git中自己的账号下的相应位置
 
 git push ssh://192.168.64.250/eccp.git branch
-
-
+```
 
 * 初始化仓库提交等操作
  * git init : 创建目录把该目录变成git可以管理的仓库
