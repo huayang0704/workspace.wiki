@@ -1,3 +1,14 @@
+
+#### 分支的意义与管理
+```     
+创建分支可以避免提交代码后对主分支的影响，同时也使你有了相对独立的开发环境。分支具有很重要的意义。
+创建并切换分支，提交代码后才能在其它机器拉分支代码git checkout -b new_branch
+查看当前分支git branch
+切换到master分支git checkout master
+合并分支到当前分支git merge new_branch，合并分支的操作是从new_branch合并到master分支，当前环境在master分支。
+删除分支git branch -d new_branch
+```
+
 ##### 主分支 Master
 * 代码库中应该有且仅有一个主分支，所有提供给用户使用的正式版本都在这个分支上发布，版本库初始化以后，默认就是在主分支上进行开发。
 ![图1](https://github.com/huayang0704/workspace/wiki/pic/git_pic/1.png)
