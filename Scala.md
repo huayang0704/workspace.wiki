@@ -5,7 +5,7 @@
 * [Scala简介](ScalaIntroduction)
   * [SBT]()
 * [更简洁,更强大]()
-  * [偏函数]()
+  * [偏函数](function)
   * 
 * [要点详解]()
   * [操作符重载]()
