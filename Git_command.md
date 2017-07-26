@@ -212,53 +212,45 @@ git push ssh://192.168.64.250/eccp.git branch
 
 
 * github 使用
+```     
  * https://github.com/ ： 登录网站创建用户
  * clone 其他人的项目(如Storm)：搜索或者直接访问点Fork就clone到自己的账户下面了
  * git clone git@github.com：huayang0704/storm.git (或者https://github.com/huayang0704/storm.git)
-     
-
-* 提交到远程仓库
-
-* git add file 添加文件到暂存区(stage)
-* git commit -m "some message" 提交到本地版本库
-* git push 提交到默认的远程分支上去
-
+```
 
 * 查看文件内容变化
-
+```     
 * git status 查看状态(是否有提交等信息)
 * git diff 查看工作目录的文件跟暂存区文件的差异
 * git diff HEAD 查看工作目录跟本地版本库的差异
-
+```    
 
 * 查看提交日志等
-
+```    
 * git log 查看日志
 * git log --pretty=oneline
 * git relog 查看命令历史
-
+```    
 
 * 撤销提交 恢复上一个版本
-
+```    
 * git reset --hard HEAD^  回到上一个版本
 * git reset --hard number 回到指定number的版本
- 
 * git checkout -- file 撤销文件的修改(意思是用本地版本库的文件来覆盖工作区目录)
 * git reset HEAD file 可以把暂存区修改的数据撤销掉
-
-* 删除文件
-* git rm file 删除文件
-*  git commit -m "" 提交删除的文件
-
+```
 
 * 远程建立仓库
+```    
 * 上传ssh文件到github
 * git remote add origin git@github.com:michaelliao/learngit.git 上传项目到远程仓库
 * git push -u origin master 生效
 
 * 克隆远程仓库
 * git clone git@github.com:michaelliao/gitskills.git 克隆远程仓库
+```
 
+```
 * 查看远程分支：git branch -a 
 * git checkout -b dev 创建并切换到dev分支，等同于git branch dev和git checkout dev
 * git  branch 查看本地分支
@@ -266,73 +258,27 @@ git push ssh://192.168.64.250/eccp.git branch
 * git chekout test ：切换分支
 * git merge dev 合并分支
 * git branch -d dev 删除分支
+```
 
 
-* 解决冲突
-* git stash
-* git pull
-* git stash pop
-
-
-* git merge --no-ff -m "merge with no-ff" dev
+* 合并分支
+```    
+git merge --no-ff -m "merge with no-ff" dev
 * 首先，master分支应该是非常稳定的，也就是仅用来发布新版本，平时不能在上面干活；
  那在哪干活呢？干活都在dev分支上，也就是说，dev分支是不稳定的，到某个时候，比如1.0版本发布时，再把dev分支合并到master上，在master分支发布1.0版本；你和你的小伙伴们每个人都在dev分支上干活，每个人都有自己的分支，时不时地往dev分支上合并就可以了。 所以，团队合作的分支看起来就像这样：
-
-
 * git stash 隐藏工作空间
 * git checkout master
 *  git stash list 查看stash列表
 * git stash clear 情况隐藏空间
 * git stash pop 恢复隐藏的工作空间
+```
 
-* git remote -v 查看远程仓库信息
-
-* git pull 更新本地库
-
-* 忽略特殊文件
-
-
-* 安装客户端略
-
-* 下载代码
-*  打开 Git Bash客户端
-*  进入代码存放的目录执行命令：git clone http://git.intra.weibo.com/datastrategy/weistreamng.git
-*  输入用户名和密码即可，自动下载代码
-
-* 上传代码
-* 打开Git Bash客户端
-* 修改.gitignore文件添加不需要上传的文件
-* 先更新 git pull
-* git add -A
-* git commit -m "some message"
-* git push origin master(具体的分支目前是feedback)
-* git status
-
-
-* 查看git版本：git --version 
-
-
-* git pull
-* git commit -a
-* git push origin feedback
-* git status
 
 * 放弃本地修改，强制更新
-
+```   
 git fetch --all
 git reset --hard origin/master
-
-
-git log
-
-
-
-
-
-
-
-
-
+```
 
 
 
