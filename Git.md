@@ -75,11 +75,11 @@ git config --unset remote.origin.url
 
 ***
 
+* [git入门](http://huanglei.me/git-theory.html)
 * 解决冲突
   * [git rebase](http://blog.csdn.net/mad1989/article/details/16885569)
 
 * [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
 ***
-
 
