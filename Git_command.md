@@ -75,6 +75,7 @@ git tag -a v0.1.2 -m “0.1.2版本” 打tag
 git tag -d v0.1.2 # 删除标签
 git push origin v0.1.2 # 将v0.1.2标签提交到git服务器
 git push origin –tags # 将本地所有标签一次性提交到git服务器 
+git push origin :refs/tags/标签名  删除远程标签
 ```  
 
 ``` 
@@ -279,7 +280,6 @@ git merge --no-ff -m "merge with no-ff" dev
 git fetch --all
 git reset --hard origin/master
 ```
-
 
 
 
