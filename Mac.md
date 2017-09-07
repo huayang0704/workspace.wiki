@@ -12,7 +12,7 @@ mkdir -p ~/.vim/{ftdetect,indent,syntax} && for d in ftdetect indent syntax ; do
 echo "syntax on" >>~/.vimrc 
 ```
 
-* 卸载idk
+* 卸载jdk
 
 ```
 命令行运行：sudo rm -rf /Library/Java/JavaVirtualMachines/jdk1.8.0_40.jdk
