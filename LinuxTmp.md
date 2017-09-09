@@ -89,5 +89,13 @@ echo 3 > /proc/sys/vm/drop_caches
 
 ```
 
+* ubuntu 中文编码设置
+```
+执行 sudo vi /etc/vim/vimrc 
+加入以下配置参数
+let &termencoding=&encoding
+set fileencodings=utf-8,gb18030,gbk,gb2312,big5
+```
+
 
 ***
