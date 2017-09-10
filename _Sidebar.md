@@ -15,6 +15,7 @@
     * [Keymap](Mac_keymap)
   * [Eclipse]()
 * [Component]()
+  * [MachineLearning](MachineLearning)
   * [Tensorflow](Tensorflow)
   * [JStorm](JStorm)
   * [Hadoop]()
