@@ -1,6 +1,6 @@
 ***
 
-* install
+* linux install
 ```
 (centos最好7.0以上)
 sudo yum update
@@ -16,6 +16,11 @@ gpgkey=https://yum.dockerproject.org/gpg
 EOF
 
 sudo yum install docker
+```
+
+* mac install
+```
+
 ```
 
 * [基本命令](dockerCommand)
