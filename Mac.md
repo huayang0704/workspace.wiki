@@ -19,4 +19,12 @@ echo "syntax on" >>~/.vimrc
 其中jdk1.8.0_40.jdk是我的jdk版本；要想查看jdk版本可用：ls /Library/Java/JavaVirtualMachines/
 ```
 
+* 查看内存
+```
+1、打开可视化应用"活动监视器"
+2、top -> 0 -> size -> 回车
+3、vm_stat
+
+```
+
 ***
