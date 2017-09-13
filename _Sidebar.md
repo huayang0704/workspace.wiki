@@ -16,7 +16,7 @@
   * [Eclipse]()
  * [MachineLearning](MachineLearning)
   * [Tensorflow](Tensorflow)
-  * [PaddlePaddle]
+  * [PaddlePaddle](PaddlePaddle)
 * [Component]()
   * [Docker](Docker)
   * [JStorm](JStorm)
