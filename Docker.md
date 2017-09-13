@@ -31,10 +31,6 @@ sudo yum install docker
 
 * [整合dubbo](DockerDubbo)
 
-* paddle paddle book
-```
-docker run -d -p 8888:8888 docker.paddlepaddle.org/book
-```
 
 
 ***
