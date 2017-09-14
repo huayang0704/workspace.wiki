@@ -18,11 +18,8 @@ EOF
 sudo yum install docker
 ```
 
-* mac install
-```
-1、wwww
+###### [mac install](https://docs.docker.com/docker-for-mac/install/)
 
-```
 
 
 * [基本命令](dockerCommand)
