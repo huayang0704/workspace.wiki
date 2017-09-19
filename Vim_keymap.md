@@ -45,6 +45,8 @@ zz:将当前行滚动于屏幕中间，zt置顶，zb置尾
 删除空行：:%s/^\n$//g
 删除包含keyword字符串的行： :g/keyword/d
 ma(26个字母),标记位置a,`a跳转到标记a位置,d`a从当前位置删除到标记a,:marks:查看所有的标记
+:set list 查看缩进情况
+:set nolist 取消查看缩进情况
 ```
 
 * 复制剪切粘贴删除       
@@ -78,9 +80,9 @@ y3B：从当前光标位置（不包括光标位置）反向复制3个单词
 ```
 :10,$ w test2.cpp     取行10到最后一行内容，保存到test2.cpp
 :r class/User.hpp    读取文件中的内容，插入到当前行的后面
+%s/ctrl+v ctrl+m//g  替换掉windows的^M后缀
 
 ```   
-
 
 
 
