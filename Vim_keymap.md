@@ -3,7 +3,6 @@
 * 配置设置       
 
 ```        
-$$E=mc^2$$
 :set nu 打开编号
 :nohl 取消高亮
 :syntax on 打开语法着色
