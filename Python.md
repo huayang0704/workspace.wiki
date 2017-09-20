@@ -1,4 +1,11 @@
 ***
+
+* 安装matplotilib
+```
+http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
+```
+
+
 * 同时遍历两个集合
 ```
 for (id,content_dict) in zip(ids,content_list):
