@@ -5,6 +5,8 @@
 http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
 ```
 
+* [语法点](PythonSyntax)
+
 * [导包,引用文件](PythonImport)
 
 * 同时遍历两个集合
