@@ -18,7 +18,7 @@ docker mi imageId //删除镜像
 ```
 docker run -d -p 8081:8080 repository:tag //启动容器
 docker run -d -p 8081:8080 -v /etc/hosts:/etc/hosts 172.16.250.1/stream/api:0.2 //挂载目录的方式启动容器
-docker run -it -v /Users/huayang/code/my/machine_learn:/ml docker.paddlepaddle.org/book /bin/bash //挂载目录的方式启动容器
+docker run -it -v /Users/huayang/code/my/machine_learn/paddlepaddle:/ml docker.paddlepaddle.org/book /bin/bash //挂载目录的方式启动容器
 docker stop containerId //停止容器
 docker ps  //查看正在运行的容器
 docker ps -a //查看所有停止的容器
