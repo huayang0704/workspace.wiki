@@ -5,6 +5,14 @@
 http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
 ```
 
+* 查看版本信息
+```
+python -V 查看python版本
+python -c "import sys;print sys.executable" 或者 which python  查看python安装位置 
+python -c "import numpy; print numpy.version.version" 查看bumpy版本
+python -c "import scipy; print scipy.version.version" 查看scipy版本
+```
+
 * [语法点](PythonSyntax)
 
 * [导包,引用文件](PythonImport)
