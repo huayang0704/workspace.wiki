@@ -1,8 +1,12 @@
 ***
 
-* 安装matplotilib
+* 安装第库
 ```
-http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
+安装matplotilib  http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
+安装gcc brew install gcc
+安装scipy pip install spicy
+安装sklearn pip install -U numpy scipy scikit-learn,#安装sklearn，我理解这个安装必须在pandas之前
+安装pandas pip install pandas
 ```
 
 * 查看版本信息
