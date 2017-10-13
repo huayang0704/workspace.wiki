@@ -6,7 +6,7 @@
 * 工具
 ```
 tools -> Vim emulator  Vim编辑模式
-control + shift + F12 放大缩小窗口
+command + shift + F12 放大缩小窗口
 ```
 
 * 调试
