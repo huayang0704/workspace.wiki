@@ -1,6 +1,6 @@
 ***
 
-* bumpy array 与 list转换
+* numpy array 与 list转换
 ```
 a=([3.234,34,3.777,6.33])
 将python list转换为numpy array
