@@ -25,6 +25,8 @@ python -c "import scipy; print scipy.version.version" 查看scipy版本
 
 * [中文分词](PythonJieba)
 
+* [numpy操作](PythonNumpy)
+
 * 时间
 ```
 start = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
