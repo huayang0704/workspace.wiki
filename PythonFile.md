@@ -1,6 +1,6 @@
 ***
 
-*numpy 写文件
+* numpy 写文件
 ```
 def save_parameters(file_name, datas):
 	'''
