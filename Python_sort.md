@@ -14,8 +14,4 @@ for (id,content_dict) in zip(ids,content_list):
 
 ```
 
-* List排序，元素为dict 
-     
-```
 
-```
