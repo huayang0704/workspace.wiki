@@ -37,7 +37,7 @@
 * [Programming language]()
   * [Java]()
   * [Python](Python)
-    * [sort](Python_sort)
+    * [集合操作](Python_sort)
   * [Shell](Shell)
   * [Scala](Scala)
   * [PHP]()
