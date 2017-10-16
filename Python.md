@@ -19,6 +19,7 @@ python -c "import scipy; print scipy.version.version" 查看scipy版本
 
 * [语法点](PythonSyntax)
 
+* [特殊语法filter,map,reduce](PythonSpeical)
 * [文件操作](PythonFile)
 
 * [导包,引用文件](PythonImport)
