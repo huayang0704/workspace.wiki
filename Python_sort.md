@@ -1,5 +1,10 @@
 ***
 
+1.python的list与java,c++的list区别
+```
+
+```
+
 * 同时遍历两个集合
 ```
 for (id,content_dict) in zip(ids,content_list):
