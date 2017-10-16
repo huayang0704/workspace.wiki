@@ -10,6 +10,13 @@ git config --global color.diff auto
 git config --global color.branch auto
 git config --global color.interactive auto
 ```     
+
+* 拉取
+```
+git pull 
+git pull origin dev
+git pull server dev
+```
   * git 设置日志格式        
 ```
 设置别名:git config --global alias.lg "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'"
@@ -82,4 +89,3 @@ git config --unset remote.origin.url
 * [高级命令](http://www.kuqin.com/shuoit/20160201/350402.html)
 
 ***
-
