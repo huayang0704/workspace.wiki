@@ -18,16 +18,12 @@ python -c "import scipy; print scipy.version.version" 查看scipy版本
 ```
 
 * [语法点](PythonSyntax)
-
 * [特殊语法filter,map,reduce](PythonSpeical)
 * [文件操作](PythonFile)
-
 * [导包,引用文件](PythonImport)
-
 * [中文分词](PythonJieba)
-
 * [numpy操作](PythonNumpy)
-
+* [pandas操作](http://www.cnblogs.com/chaosimple/p/4153083.html)
 * 时间
 ```
 start = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
