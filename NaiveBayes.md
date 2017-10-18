@@ -3,6 +3,7 @@
 #### 朴素贝叶斯实现垃圾信息分类
 
 ##### [代码github](https://github.com/huayang0704/naive_bayes.git)
+##### [CSDN博客](http://blog.csdn.net/hua0704/article/details/78270046)
 
 1.贝叶斯定义([贝叶斯算法介绍](NayesOverview))
 ```
