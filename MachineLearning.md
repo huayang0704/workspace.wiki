@@ -2,6 +2,8 @@
 
 ###### [机器学习路径](MLPath)
 
+#####  [naive bayes朴素贝叶斯](NaiveBayes)
+
 ###### [感知器](Perceptron)
 
 ###### [线性回归](LinearRegression)
