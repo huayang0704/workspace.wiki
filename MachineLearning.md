@@ -2,13 +2,18 @@
 
 ###### [机器学习路径](MLPath)
 
+###### [符号读音](SymbolRead)
+
+***
+
 #####  [naive bayes朴素贝叶斯](NaiveBayes)
 
-###### [感知器](Perceptron)
+***
 
+###### [Gradient descent梯度下降](GradientDescent)
+###### [感知器](Perceptron)
 ###### [线性回归](LinearRegression)
 
-###### [符号读音](SymbolRead)
 
 ###### 基本概念
 * 监督学习(supervised learning)
