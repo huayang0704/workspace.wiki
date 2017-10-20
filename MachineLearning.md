@@ -10,7 +10,7 @@
 
 ***
 
-###### [Gradient descent梯度下降](GradientDescent)     
+###### [Gradient descent梯度下降](GradientDescent)         
 ###### [感知器](Perceptron)      
 ###### [线性回归](LinearRegression)
 
