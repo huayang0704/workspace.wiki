@@ -21,6 +21,9 @@
 ###### 基本概念
 
   * [正则化](PythonRegularization)
+  * [二分类问题评价指标](ClassifyEvaluation)
+
+***
 
 * 监督学习(supervised learning)
   * 通过已有的一部分输入数据与输出数据之间的对应关系，生成一个函数，将输入映射到合适的输出，例如分类
