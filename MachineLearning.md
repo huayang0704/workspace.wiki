@@ -21,7 +21,7 @@
 ###### 基本概念
 
   * [正则化](PythonRegularization)
-  * [二分类问题评价指标](ClassifyEvaluation)
+  * [模型评价指标](ClassifyEvaluation)
 
 ***
 
