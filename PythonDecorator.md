@@ -20,8 +20,8 @@ p({'x':1,'y':2}) #{'x':1,'y':1}
 
 ```
 
-2.装饰器示例
 
+2.装饰器示例
 ```
 def logger(func):
   def inner(*args, **kwargs):
