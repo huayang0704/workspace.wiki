@@ -21,6 +21,7 @@ git reset commit_id,commit_id是第二次的commit_id(保留修改)
 git log,查看commit_id
 git reset --hard commit_id,回退到某一版本(不保留修改)
 git push -f，强制更新
+git push -f -u origin mater
 ```   
 
 * git删除文件：
