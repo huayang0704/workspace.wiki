@@ -16,6 +16,7 @@
   * [高级Shell脚本编程主题]()
 
 * [awk](awk)
+* [sed](sed)
 
 * 添加用户&root权限
 
