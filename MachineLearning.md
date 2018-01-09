@@ -20,6 +20,10 @@
 
 ###### [线性回归](LinearRegression)
 
+###### [逻辑回归](LogisticRegression)
+
+###### [GBDT](GBDTRegression)
+
 ***
 
 ###### 基本概念
