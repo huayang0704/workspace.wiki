@@ -13,6 +13,12 @@
 
 ***
 
+* 终端目录颜色设置
+```
+export CLICOLOR=1
+export LSCOLORS=exfxaxdxcxegedabagacad
+```
+
 * scala语法高亮显示
 
 ```
