@@ -19,7 +19,7 @@ export CLICOLOR=1
 export LSCOLORS=exfxaxdxcxegedabagacad
 ```
 
-* scala语法高亮显示
+* 语法高亮显示
 
 ```
 mkdir -p ~/.vim/{ftdetect,indent,syntax} && for d in ftdetect indent syntax ; do curl -o ~/.vim/$d/scala.vim https://raw.githubusercontent.com/gchen/scala.vim/master/scala.vim; done
