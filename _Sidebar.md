@@ -35,7 +35,7 @@
   * [Mysql](Mysql)
   * [Sqoop](Sqoop)
 * [Programming language]()
-  * [Java]()
+  * [Java](Java)
   * [Python](Python)
     * [集合操作](Python_sort)
   * [Shell](Shell)
