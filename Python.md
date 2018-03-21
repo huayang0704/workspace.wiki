@@ -7,7 +7,9 @@
 安装gcc:  sudo brew install gcc
 安装spicy: sudo pip install spicy
 安装sklearn: sudo pip install -U numpy scipy scikit-learn,#安装sklearn，我理解这个安装必须在pandas之前
--- 如果出现错误执行：sudo pip install numpy --upgrade --ignore-installed
+-- 如果出现错误执行：Operation not permitted: '/tmp/pip-KQOdq8-uninstall/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/numpy-1.8.0rc1-py2.7.egg-info'
+  sudo pip install numpy --upgrade --ignore-installed
+  sudo pip install scikit-learn --upgrade --ignore-installed
 安装pandas: sudo pip install pandas
 ```
 
