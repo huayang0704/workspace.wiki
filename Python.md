@@ -7,6 +7,7 @@
 安装gcc:  sudo brew install gcc
 安装spicy: sudo pip install spicy
 安装sklearn: sudo pip install -U numpy scipy scikit-learn,#安装sklearn，我理解这个安装必须在pandas之前
+-- 如果出现错误执行：sudo pip install numpy --upgrade --ignore-installed
 安装pandas: sudo pip install pandas
 ```
 
