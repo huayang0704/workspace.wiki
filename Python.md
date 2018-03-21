@@ -2,7 +2,8 @@
 
 * 安装第三库
 ```
-安装matplotilib:  http://matplotlib.org/faq/installing_faq.html#install-osx-binaries
+安装pip:curl -O https://bootstrap.pypa.io/get-pip.py, python get-pip.py
+安装matplotilib:  python -mpip install matplotlib (http://matplotlib.org/faq/installing_faq.html#install-osx-binaries)
 安装gcc:  brew install gcc
 安装spicy: pip install spicy
 安装sklearn: pip install -U numpy scipy scikit-learn,#安装sklearn，我理解这个安装必须在pandas之前
