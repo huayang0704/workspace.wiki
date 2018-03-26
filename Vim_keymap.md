@@ -4,6 +4,7 @@
 
 ```        
 :set nu 打开编号
+:set hlsearch 设置高亮
 :nohl 取消高亮
 :syntax on 打开语法着色
 :syntax off 关闭语法着色
