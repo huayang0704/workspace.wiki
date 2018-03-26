@@ -8,6 +8,7 @@
 :nohl 取消高亮
 :syntax on 打开语法着色
 :syntax off 关闭语法着色
+: set ts = 4 设置缩紧
 :!ls -l 执行shell命令
 vim -o f1.txt f2.txt 垂直切换窗口
 vim -O f1.txt f2.txt 水平切换窗口
