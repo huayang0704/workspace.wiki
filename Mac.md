@@ -18,6 +18,7 @@
 export CLICOLOR=1
 export LSCOLORS=exfxaxdxcxegedabagacad
 ```
+* [服务器空闲时保持连接](https://www.jianshu.com/p/31ea8c46487b)
 
 * 语法高亮显示
 
