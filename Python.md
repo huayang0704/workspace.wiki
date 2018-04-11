@@ -27,7 +27,7 @@ python -c "import scipy; print scipy.version.version" 查看scipy版本
 * [导包,引用文件](PythonImport)
 * [中文分词](PythonJieba)
 * [numpy操作](PythonNumpy)
-* [pandas操作](http://www.cnblogs.com/chaosimple/p/4153083.html)
+* [pandas操作](PythonPandas)
 * [时间](PythonTime)
 
 ```
