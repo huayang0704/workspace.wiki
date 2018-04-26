@@ -1,5 +1,6 @@
 ***
 
+* [代码规范](http://www.codeceo.com/google-python-guide.html)
 * 安装第三库
 ```
 安装pip:curl -O https://bootstrap.pypa.io/get-pip.py, sudo python get-pip.py
