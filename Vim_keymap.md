@@ -86,7 +86,14 @@ y3B：从当前光标位置（不包括光标位置）反向复制3个单词
 
 ```   
 
+* 设置字符编码
+```
+:set encoding=utf-8
+:set fileencodings=ucs-bom,utf-8,cp936
+:set fileencoding=gb2312
+:set termencoding=utf-8
 
+```
 
 
 
