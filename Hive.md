@@ -4,6 +4,52 @@
 * [Hive随机抽样](http://www.tuicool.com/articles/MZFVFb)
 * [hive insert方式](Hive2Inster)
 
+<br>
+
+create table
+```
+USE DATABASE;
+CREATE [EXTERNAL] TABLE IF NOT EXISTS DB.TABLE_NAME (
+COL_NAME DATA_TYPE COMMENT COL_COMMENT,
+COL2_NAME DATA_TYPE COMMENT COL2_COMMENT
+)
+COMMENT TABLE_COMMENT
+PARTITION BY(
+    COL_NAME DATA_TYPE COMMENT COL_COMMENT,
+    COL2_NAME DATA_TYPE COMMENT COL2_COMMENT
+)
+ROW FORMAT DELIMITED
+    FIELDS TERMINATED BY '\t'
+STORED AS ORC\TEXTFILE
+LOCATION
+    '/user/xxx/xxx.db/table_name'
+;
+
+CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS] [db_name.]table_name
+    LIKE existing_table_or_view_name
+    [LOCATION hdfs_path];
+
+USE tmp_db;
+CREATE EXTERNAL TABLE IF NOT EXISTS tmp_db.tmp_name (
+COL_NAME DATA_TYPE COMMENT COL_COMMENT,
+COL2_NAME DATA_TYPE COMMENT COL2_COMMENT
+)
+COMMENT TABLE_COMMENT
+PARTITION BY(
+    id STRING COMMENT 'id',
+    age int COMMENT 'age',
+    money bigint COMMENT 'money'
+)
+ROW FORMAT DELIMITED
+    FIELDS TERMINATED BY '\t'
+STORED AS ORC
+LOCATION
+    '/user/name/tmp.db/tmp_name'
+;
+
+```
+<br>
+
 * 执行hql语句   
 ```    
 hive -e "select * from test where dt=20160622 limit 10"     
