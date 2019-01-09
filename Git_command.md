@@ -1,8 +1,8 @@
 ***
 
-* 恢复文件  
+* 恢复文件      
    
-  * 只修改未add     
+* 只修改未add     
 ```
 git checkout fileName
 ```
