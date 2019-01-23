@@ -33,6 +33,10 @@
   * grep -H 'spring' *.xml //查找所有包含spring的xml文件
   * grep -rn "hello,world" *  //递归查找当前目录下所有包含指定内容的文件
 
+
+* 去重排序
+  * sort test.txt | uniq -c | sort -rn 
+
 ***
 
 * 后台运行程序
