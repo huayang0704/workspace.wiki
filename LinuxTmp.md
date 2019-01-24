@@ -34,8 +34,9 @@
   * grep -rn "hello,world" *  //递归查找当前目录下所有包含指定内容的文件
 
 
-* 去重排序
-  * sort test.txt | uniq -c | sort -rn 
+* 排序
+  * sort test.txt | uniq -c | sort -rn  //去重排序
+  * sort -n -k 2 -t : facebook.txt      //指定列排序，-n是对数字排序
 
 ***
 
