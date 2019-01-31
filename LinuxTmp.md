@@ -32,6 +32,7 @@
   * grep "string" */*.pb  //查找文件内容
   * grep -H 'spring' *.xml //查找所有包含spring的xml文件
   * grep -rn "hello,world" *  //递归查找当前目录下所有包含指定内容的文件
+  * grep -v "xx" // 排除xx关键词
 
 
 * 排序
