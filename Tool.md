@@ -16,4 +16,11 @@
   * [在屏幕上画 vill q](http://www.pixelegg.me/vill-q)
   * [吸取颜色工具](sip http://sipapp.io/)
 
+
+* quickTime暂停
+
+```
+esc弹窗停止框，按住option再点击停止键即暂停
+```
+
 ***
