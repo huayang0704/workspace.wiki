@@ -60,6 +60,11 @@ hive --hivevar dt=20160622 -f "test.hql"
 hive --hivevar dt=20160622 --hivevar city=cq -f "test.hl"       
 ```      
 
+* 修改分区名称
+```
+ALTER TABLE table_name PARTITION (dt='2008-08-08') RENAME TO PARTITION (dt='20080808');
+```
+
 * 查看元数据      
 ```     
 * 查看表字段信息
