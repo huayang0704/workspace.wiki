@@ -12,6 +12,9 @@
 
 * htop
 
+* 软连接
+  * ln -s file1 file1soft  (file1soft -> file1)
+
 * curl
   * get请求&指定编码
     * curl -H "Content-Type:text/html;charset=UTF-8" "http://test"
