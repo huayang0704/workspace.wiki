@@ -115,4 +115,7 @@ ALTER TABLE shphonefeature DROP IF EXISTS PARTITION(year = 2015, month = 10, day
 4.'' 表示的是字段不为null且为空字符串，此时用 a is null 是无法查询这种值的，必须通过 a=''  或者 length(a)=0 查询,如果是多个空字符串可以用,length(trim(a)) = 0查询
 ```
 
+* 开启本地化
+  * set hive.exec.mode.local.auto=true
+
 ***
