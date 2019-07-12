@@ -28,3 +28,17 @@ passed huayang
      huayang ALL=(ALL)       NOPASSWD: ALL （注意空格）
 
 ```
+
+* 自动发送密码
+
+```
+
+#!/usr/bin/expect
+set password "1wsx!WSX1wsx"
+spawn ssh huayang@dev7.corp.kuaishou.com
+expect "**password:"
+send "$password\r"
+interact
+
+```
+
