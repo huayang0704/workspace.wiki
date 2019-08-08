@@ -29,5 +29,38 @@ passed huayang
 
 ```
 
+* screen 用法
+```
+screen -S xName   //创建名为xName的session，同时进入该session
+ctl + a, 再按 d  //退出session
+screen -ls // 查看session状态,如果在session中状态为Attached,如果退出状态则为Detached
+screen -r xName //进入session状态
+exit //在session中执行表示退出session
+screen -wipe  //清除状态为Dead的session
 
+//在session中执行
+ctl + a, 再按c  //创建新窗口
+ctl + a, 再按w  //左下角显示所有窗口, 带*符号的表示是当前窗口
+ctl + a, 再按[0-9] //跳转到指定数字的窗口
+ctl + a, 再按n   //跳转到下一个窗口
+ctl + a, 再按p   //跳转到前一个窗口
+ctl + a, 再按k   //kill掉当前窗口
+
+```
+
+* tmux用法
+```
+
+
+```
+
+
+
+
+
+
+
+
+
+```
 
