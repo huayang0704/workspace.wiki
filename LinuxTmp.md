@@ -10,6 +10,8 @@
 * 恢复.swp文件
   * vim -r .xxx.swp 保存即可
 
+* 文本排序 : sort tengxun_org.txt |uniq -c |sort -k 1 -n -r >tengxun_org_sort.txt
+
 * htop
 
 * 软连接
