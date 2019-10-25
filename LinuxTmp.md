@@ -12,6 +12,8 @@
 
 * 文本排序 : sort tengxun_org.txt |uniq -c |sort -k 1 -n -r >tengxun_org_sort.txt
 
+* 提取文本 : cat wangzherongyang.txt |awk -F '[:|\t]' '{print $2}'
+
 * htop
 
 * 软连接
