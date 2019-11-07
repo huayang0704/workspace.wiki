@@ -3,13 +3,14 @@
 * 基本命令
 
 ```
+查看代码的提交记录：svn blame  file_name(文件名) | grep "data(某一行内容)"
 
 查看文件状态：svn status
 导出项目: svn checkout path（path是服务器上的目录）、例如：svn checkout svn://192.168.1.1/pro/domain
 更新项目: svn update
 提交文件: svn add file.txt，svn commit -m "注释" file.txt
 删除文件: svn delete file.txt，svn commit -m "注释"
-查看日志: svn　log　文件名
+查看日志: svn　log　文件名 -l 10
 查看文件详细信息:svn　info　文件名
 创建被svn管理的目录:svn　mkdir　目录名，svn　mkdir　-m　"新增目录备注文本"　http://目录全路径
 解决冲突:
