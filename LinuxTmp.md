@@ -115,6 +115,7 @@ set fileencodings=utf-8,gb18030,gbk,gb2312,big5
 ```
 替换每行第一次出现：sed -e 's/\t/@@@/' xx.txt
 替换每行所有出现：sed -e 's/\t/@@@/g' xx.txt
+sed -i 's/oldstr/newstr/g'  `grep oldstr -rl ./`
 ```
 
 ***
