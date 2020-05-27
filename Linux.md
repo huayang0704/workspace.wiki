@@ -75,6 +75,9 @@ ctrl +b, 再按,  //修改窗口的名称
 
 ```
 
+批量删除大量文件
+find ./ -type d -delete  (目录)
+find ./ -type f -delete （文件）
 
 
 
